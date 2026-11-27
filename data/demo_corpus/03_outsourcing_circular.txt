@@ -1,0 +1,50 @@
+@doc_id: SCA-CIR-2024-031
+@title: SCA Circular on Outsourcing and Third-Party Risk (fictional demo circular)
+@type: regulatory_circular
+@aliases: sca/cir/2024/031; sca-cir-2024-031; outsourcing circular; third-party risk circular; circular 031; 2024/031
+@label: Para
+
+Para 1.1 Applicability
+This Circular applies to all regulated intermediaries that outsource any activity to a service provider, including cloud service providers.
+
+Para 2.1 Material Outsourcing
+An outsourcing arrangement is material if its failure would significantly impair the regulated entity's services, financial position or compliance, or if it involves the sharing of client data.
+
+Para 3.1 Board Responsibility
+The Board shall approve an outsourcing policy and review it at least annually. Responsibility for compliance cannot be outsourced.
+
+Para 4.1 Due Diligence
+Before entering into a material outsourcing, the regulated entity shall assess the service provider's financial soundness, security controls, reputation and capability.
+
+Para 4.2 Audit Rights
+Contracts shall give the regulated entity and the Authority the right to audit the service provider and to access its records.
+
+Para 4.3 Sub-Contracting
+A service provider shall not sub-contract any material activity without the prior written consent of the regulated entity. The regulated entity remains responsible for the acts of the sub-contractor.
+
+Para 5.1 Contract Terms
+Every outsourcing shall be governed by a written agreement specifying the scope of services, service levels, confidentiality obligations and termination rights.
+
+Para 6.1 Client Data Confidentiality
+Client data shall be used only for the contracted purpose and shall be segregated from the data of the service provider's other clients.
+
+Para 6.2 Data Localisation
+Client data shall be stored within India. Processing of client data outside India is permitted only with the prior approval of the Authority.
+
+Para 7.1 Exit Strategy
+The regulated entity shall maintain an exit plan for every material outsourcing. The service provider shall provide transition support for a period of at least 6 months.
+
+Para 8.1 Reporting of Outsourcing
+Every material outsourcing shall be reported to the Authority within 30 days of signing the agreement.
+
+Para 8.2 Incident Reporting
+Any cyber incident at a service provider that affects client data shall be reported to the Authority within 6 hours of the regulated entity becoming aware of it.
+
+Para 9.1 Cloud Providers
+Only cloud service providers empanelled with the Authority may be used for material workloads.
+
+Para 9.2 Encryption Keys
+The regulated entity shall retain control of the encryption keys for client data held on the cloud. The keys shall not be shared with the cloud service provider.
+
+Para 10.1 Non-Compliance
+Non-compliance attracts a monetary penalty of up to Rs 1 crore per violation and may lead to suspension of registration.

@@ -1,0 +1,7475 @@
+{
+ "dev": {
+  "naive": {
+   "aggregate": {
+    "n_answerable": 25,
+    "n_oos": 5,
+    "recall": 0.68,
+    "ctx_precision": 0.6793333333333333,
+    "mrr": 0.6813333333333332,
+    "fact_coverage": 0.54,
+    "citation_precision": 0.2533333333333333,
+    "citation_recall": 0.64,
+    "faithfulness": 0.7466666666666666,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.54,
+     0.84
+    ],
+    "fact_coverage_ci": [
+     0.36,
+     0.72
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.36666666666666664,
+    "n_answered": 30,
+    "latency_ms": 0.9187757666571391
+   },
+   "rows": [
+    {
+     "id": "q01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.230793999980051,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0955679998687629,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.2",
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q03",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8637839999892094,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a73.2",
+      "ADP-2024 \u00a73.2",
+      "ADP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q04",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8855400000129521,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ADP-2024 \u00a710.2",
+      "ISP-2024 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q05",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8989329999167239,
+     "cited": [
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q06",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8266300000059346,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a73.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q07",
+     "cat": "ambiguous_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8113269998375472,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8603969999967376,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a75.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8254480001141928,
+     "cited": [
+      "ADP-2024 \u00a75.2",
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8783280001125604,
+     "cited": [
+      "ADP-2024 \u00a76.2",
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8057979998739029,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.1",
+      "ISP-2024 \u00a74.2",
+      "ISP-2024 \u00a73.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8585540000467518,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a76.2",
+      "ADP-2024 \u00a79.4",
+      "SCA-CIR-2024-031 \u00a75.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8428739998862511,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.1",
+      "ISP-2024 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8808689999568742,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9982210000316627,
+     "cited": [
+      "ISP-2024 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "ADP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8823910001183322,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a71.1",
+      "ISP-2024 \u00a72.2"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q17",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0509209998872393,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "SCA-CIR-2024-087 \u00a77.1",
+      "SCA-CIR-2024-087 \u00a73.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1139469999079665,
+     "cited": [
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q19",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.3981759999524002,
+     "cited": [
+      "ISP-2024 \u00a76.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q20",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.882278999938535,
+     "cited": [
+      "ADP-2024 \u00a77.3",
+      "ADP-2024 \u00a78.2",
+      "SCA-CIR-2024-087 \u00a71.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q21",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8473350000031132,
+     "cited": [
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a71.2"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.2,
+     "mrr": 0.2,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q22",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8854520000340926,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.45,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q23",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9365399999978763,
+     "cited": [
+      "ISP-2024 \u00a72.2",
+      "ISP-2024 \u00a76.3",
+      "ADP-2024 \u00a77.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q24",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8671500002037646,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "ISP-2024 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q25",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8341199999222226,
+     "cited": [
+      "ISP-2024 \u00a75.1",
+      "ADP-2024 \u00a78.1",
+      "ISP-2024 \u00a78.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q26",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8098419999669204,
+     "cited": [
+      "ADP-2024 \u00a71.1",
+      "ADP-2024 \u00a710.2",
+      "ADP-2024 \u00a712.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q27",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.869846000000507,
+     "cited": [
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a77.2",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q28",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.839864999989004,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a710.1",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-087 \u00a75.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q29",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8883210000476538,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "ISP-2024 \u00a76.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q30",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.89402300011443,
+     "cited": [
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a712.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "parent_dense": {
+   "aggregate": {
+    "n_answerable": 25,
+    "n_oos": 5,
+    "recall": 0.94,
+    "ctx_precision": 0.8733333333333333,
+    "mrr": 0.8733333333333333,
+    "fact_coverage": 0.66,
+    "citation_precision": 0.35999999999999993,
+    "citation_recall": 0.9,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.88,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.48,
+     0.84
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.23333333333333334,
+    "n_answered": 30,
+    "latency_ms": 0.8811990666724038
+   },
+   "rows": [
+    {
+     "id": "q01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9264569999913874,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9488839999676202,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.3",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q03",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8951810000326077,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-087 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q04",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8315660001017022,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a71.1",
+      "ISP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q05",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8122290000756038,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q06",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9261160000733071,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.2",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q07",
+     "cat": "ambiguous_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8536430001413464,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a79.2",
+      "ADP-2024 \u00a77.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8686630000056539,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "ISP-2024 \u00a77.1",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8725870000034774,
+     "cited": [
+      "ADP-2024 \u00a75.2",
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.3100129999656929,
+     "cited": [
+      "ADP-2024 \u00a76.2",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.860973000044396,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2",
+      "ISP-2024 \u00a74.3",
+      "ISP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9167209999532133,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a76.2",
+      "ADP-2024 \u00a710.1",
+      "SCA-CIR-2024-031 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8701149999978952,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "ISP-2024 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8653119998598413,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8768709999458224,
+     "cited": [
+      "ISP-2024 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8585080000784728,
+     "cited": [
+      "ISP-2024 \u00a77.1",
+      "ISP-2024 \u00a72.1",
+      "ISP-2024 \u00a72.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q17",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7918599999356957,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "SCA-CIR-2024-087 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8611850000761478,
+     "cited": [
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q19",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8997429999908491,
+     "cited": [
+      "ISP-2024 \u00a76.2",
+      "ISP-2024 \u00a76.1",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q20",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8808080000335394,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a72.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q21",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8382799998116752,
+     "cited": [
+      "ISP-2024 \u00a72.1",
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a78.3"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q22",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8675819998416046,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a79.2",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q23",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8296080000036454,
+     "cited": [
+      "ISP-2024 \u00a72.2",
+      "ISP-2024 \u00a72.3",
+      "SCA-CIR-2024-031 \u00a74.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q24",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8331939999379756,
+     "cited": [
+      "ISP-2024 \u00a74.2",
+      "ISP-2024 \u00a74.1",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q25",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8632010000155788,
+     "cited": [
+      "ISP-2024 \u00a75.2",
+      "ISP-2024 \u00a75.1",
+      "ISP-2024 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q26",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8397040001000278,
+     "cited": [
+      "ADP-2024 \u00a71.1",
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a710.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q27",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8461759999818241,
+     "cited": [
+      "ADP-2024 \u00a78.4",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q28",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8498960000906663,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a710.1",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q29",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9075730000631665,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a79.2",
+      "ISP-2024 \u00a77.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q30",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8333230000516778,
+     "cited": [
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a79.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid": {
+   "aggregate": {
+    "n_answerable": 25,
+    "n_oos": 5,
+    "recall": 0.94,
+    "ctx_precision": 0.8646666666666667,
+    "mrr": 0.8646666666666667,
+    "fact_coverage": 0.66,
+    "citation_precision": 0.35999999999999993,
+    "citation_recall": 0.9,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.88,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.48,
+     0.84
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.23333333333333334,
+    "n_answered": 30,
+    "latency_ms": 1.0168597666885641
+   },
+   "rows": [
+    {
+     "id": "q01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.366650999898411,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a72.1",
+      "ADP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1104620000423893,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.3",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q03",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1328800001138006,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-087 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q04",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.031056000101671,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a71.1",
+      "ISP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q05",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.02145500000006,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a72.1",
+      "ADP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q06",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9960570000657754,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.2",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q07",
+     "cat": "ambiguous_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.053689999935159,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a79.2",
+      "ADP-2024 \u00a77.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0302540000566296,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "ISP-2024 \u00a77.1",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9701100000256702,
+     "cited": [
+      "ADP-2024 \u00a75.2",
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9484730001076969,
+     "cited": [
+      "ADP-2024 \u00a76.2",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9913579999647482,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2",
+      "ISP-2024 \u00a74.3",
+      "ISP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0034550000455056,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a76.2",
+      "ADP-2024 \u00a710.1",
+      "SCA-CIR-2024-031 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0160709999809114,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "ISP-2024 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9345929997834901,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9835329999532405,
+     "cited": [
+      "ISP-2024 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9738080000261107,
+     "cited": [
+      "ISP-2024 \u00a77.1",
+      "ISP-2024 \u00a72.1",
+      "ISP-2024 \u00a72.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q17",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0444819999975152,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "SCA-CIR-2024-087 \u00a78.1",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0016720001431167,
+     "cited": [
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q19",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0107669999115387,
+     "cited": [
+      "ISP-2024 \u00a76.2",
+      "ISP-2024 \u00a76.1",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q20",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9561990001429876,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a72.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q21",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9627980000459502,
+     "cited": [
+      "ISP-2024 \u00a72.1",
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a78.3"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.2,
+     "mrr": 0.2,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q22",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9958529999494203,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ISP-2024 \u00a72.1",
+      "ADP-2024 \u00a79.2"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q23",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.035621999903924,
+     "cited": [
+      "ISP-2024 \u00a72.2",
+      "ISP-2024 \u00a72.3",
+      "SCA-CIR-2024-031 \u00a74.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q24",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0314800000514879,
+     "cited": [
+      "ISP-2024 \u00a74.2",
+      "ISP-2024 \u00a74.1",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q25",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0274080001408947,
+     "cited": [
+      "ISP-2024 \u00a75.2",
+      "ISP-2024 \u00a75.1",
+      "ISP-2024 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q26",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9527030000526793,
+     "cited": [
+      "ADP-2024 \u00a71.1",
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a710.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q27",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0745810000116762,
+     "cited": [
+      "ADP-2024 \u00a78.4",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q28",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9448829999882946,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a710.1",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q29",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9522870001319461,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.1",
+      "ISP-2024 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q30",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9511520000842211,
+     "cited": [
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a712.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid_plan": {
+   "aggregate": {
+    "n_answerable": 25,
+    "n_oos": 5,
+    "recall": 1.0,
+    "ctx_precision": 0.97,
+    "mrr": 0.98,
+    "fact_coverage": 0.74,
+    "citation_precision": 0.4133333333333333,
+    "citation_recall": 0.98,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.56,
+     0.9
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.16666666666666666,
+    "n_answered": 30,
+    "latency_ms": 1.25288426664459
+   },
+   "rows": [
+    {
+     "id": "q01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.7241890001287175,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a72.1",
+      "ADP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1518930000420369,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.3",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q03",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1553570000160107,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-087 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q04",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1362930000586857,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a71.1",
+      "ISP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q05",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.130863999946996,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "ADP-2024 \u00a72.1",
+      "ADP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q06",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.055390000033185,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.2",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q07",
+     "cat": "ambiguous_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0405709998622115,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a79.2",
+      "ADP-2024 \u00a77.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.7029890000230807,
+     "cited": [
+      "ADP-2024 \u00a78.2",
+      "SCA-CIR-2024-031 \u00a76.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1392760000035196,
+     "cited": [
+      "ADP-2024 \u00a75.2",
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0925419999239239,
+     "cited": [
+      "ADP-2024 \u00a76.2",
+      "ADP-2024 \u00a76.1",
+      "ADP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9870439999986047,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2",
+      "ISP-2024 \u00a74.3",
+      "ISP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2456769999289463,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a76.2",
+      "ADP-2024 \u00a710.1",
+      "ISP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0968459999958213,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "ISP-2024 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9852509999745962,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2718690001065625,
+     "cited": [
+      "ISP-2024 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.184423999916362,
+     "cited": [
+      "ISP-2024 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q17",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1373690000482384,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a712.1",
+      "SCA-CIR-2024-087 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1940269997694486,
+     "cited": [
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a75.2",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q19",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0755179999932807,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a76.2",
+      "ISP-2024 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q20",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1664449999670978,
+     "cited": [
+      "ADP-2024 \u00a77.3",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-087 \u00a73.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q21",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2361800000917356,
+     "cited": [
+      "ADP-2024 \u00a710.1",
+      "SCA-CIR-2024-031 \u00a76.2",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q22",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.211638999848219,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "ISP-2024 \u00a72.1",
+      "ADP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.75,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q23",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1389930000168533,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ISP-2024 \u00a72.2",
+      "ADP-2024 \u00a79.4"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q24",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.9863510000277529,
+     "cited": [
+      "ISP-2024 \u00a74.1",
+      "ISP-2024 \u00a74.2",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q25",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.9376479999664298,
+     "cited": [
+      "ISP-2024 \u00a75.1",
+      "ISP-2024 \u00a75.2",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q26",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.015181999946435,
+     "cited": [
+      "ADP-2024 \u00a71.1",
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a710.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q27",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.1606019999135242,
+     "cited": [
+      "ADP-2024 \u00a78.4",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q28",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0866419999047139,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a710.1",
+      "ADP-2024 \u00a77.2",
+      "ISP-2024 \u00a76.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q29",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.031058999956258,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.1",
+      "ISP-2024 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "q30",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.1083979999284566,
+     "cited": [
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a712.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "full": {
+   "aggregate": {
+    "n_answerable": 25,
+    "n_oos": 5,
+    "recall": 1.0,
+    "ctx_precision": 0.97,
+    "mrr": 0.98,
+    "fact_coverage": 0.98,
+    "citation_precision": 0.92,
+    "citation_recall": 0.98,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.94,
+     1.0
+    ],
+    "oos_abstain": 1.0,
+    "unsupported_answer_rate": 0.0,
+    "n_answered": 25,
+    "latency_ms": 1.4645703666625802
+   },
+   "rows": [
+    {
+     "id": "q01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.170430000001943,
+     "cited": [
+      "ADP-2024 \u00a79.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0816799999702198,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q03",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0747150000725014,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a73.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q04",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0245349999422615,
+     "cited": [
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q05",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.056390999906398,
+     "cited": [
+      "ADP-2024 \u00a78.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q06",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.418759999978647,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q07",
+     "cat": "ambiguous_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.3184240000327918,
+     "cited": [
+      "ADP-2024 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.54244199995901,
+     "cited": [
+      "ADP-2024 \u00a78.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1516759999494752,
+     "cited": [
+      "ADP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1799659998814604,
+     "cited": [
+      "ADP-2024 \u00a76.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2375899999597095,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2",
+      "ISP-2024 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.7012600000043676,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a76.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.7707649998328634,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.6895810000505662,
+     "cited": [
+      "ISP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.7732610000393834,
+     "cited": [
+      "ISP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.7282499999282663,
+     "cited": [
+      "ISP-2024 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q17",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.395487000057983,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "SCA-CIR-2024-087 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.6507919999639853,
+     "cited": [
+      "ADP-2024 \u00a78.3",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q19",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.937481000140906,
+     "cited": [
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q20",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.7773519999764176,
+     "cited": [
+      "ADP-2024 \u00a77.3",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q21",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.4542720000463305,
+     "cited": [
+      "ADP-2024 \u00a710.1",
+      "SCA-CIR-2024-031 \u00a76.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q22",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2817380001024503,
+     "cited": [
+      "ADP-2024 \u00a79.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.75,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 1.0,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q23",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1761169999763297,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ISP-2024 \u00a72.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q24",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.2302019999642653,
+     "cited": [
+      "ISP-2024 \u00a74.1",
+      "ISP-2024 \u00a73.1",
+      "ISP-2024 \u00a74.2",
+      "ADP-2024 \u00a75.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q25",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.12480300012885,
+     "cited": [
+      "ISP-2024 \u00a75.1",
+      "ISP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "q26",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.9450679999645217,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "q27",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 1.0467469998047818,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "q28",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 1.1354590002383702,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "q29",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.9633129999429002,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "q30",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.8985540000594483,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    }
+   ]
+  }
+ },
+ "heldout": {
+  "naive": {
+   "aggregate": {
+    "n_answerable": 16,
+    "n_oos": 4,
+    "recall": 0.5,
+    "ctx_precision": 0.4583333333333333,
+    "mrr": 0.4583333333333333,
+    "fact_coverage": 0.625,
+    "citation_precision": 0.16666666666666666,
+    "citation_recall": 0.5,
+    "faithfulness": 0.7291666666666666,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.25,
+     0.75
+    ],
+    "fact_coverage_ci": [
+     0.375,
+     0.875
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.6,
+    "n_answered": 20,
+    "latency_ms": 1.3671045500075252
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0451060001059886,
+     "cited": [
+      "ADP-2024 \u00a72.1",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9699690000388728,
+     "cited": [
+      "ADP-2024 \u00a79.3",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a79.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8823959998380815,
+     "cited": [
+      "ADP-2024 \u00a73.2",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8699489999344223,
+     "cited": [
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a79.3",
+      "ADP-2024 \u00a75.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8397269998567936,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "ADP-2024 \u00a78.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7991930001480796,
+     "cited": [
+      "ISP-2024 \u00a710.1",
+      "ISP-2024 \u00a78.1",
+      "ISP-2024 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9171419999347563,
+     "cited": [
+      "ISP-2024 \u00a78.1",
+      "ADP-2024 \u00a78.3",
+      "ISP-2024 \u00a710.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.2557610000148998,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1",
+      "SCA-CIR-2024-087 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a75.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.330871000140178,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.6224920000240672,
+     "cited": [
+      "ADP-2024 \u00a79.4",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.8561989999170692,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "ADP-2024 \u00a79.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.119268999990709,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.2",
+      "ADP-2024 \u00a77.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.6329779999750826,
+     "cited": [
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a712.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.6466689999106165,
+     "cited": [
+      "ADP-2024 \u00a77.1",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.327395000089382,
+     "cited": [
+      "ADP-2024 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.272046000053706,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h17",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.1215040000251975,
+     "cited": [
+      "ADP-2024 \u00a712.1",
+      "ADP-2024 \u00a71.2",
+      "ADP-2024 \u00a79.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h18",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.1685470000202258,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a71.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.3217380001151469,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ISP-2024 \u00a710.1",
+      "ADP-2024 \u00a71.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.3431400000172289,
+     "cited": [
+      "ADP-2024 \u00a73.2",
+      "ISP-2024 \u00a72.2",
+      "ADP-2024 \u00a79.4"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "parent_dense": {
+   "aggregate": {
+    "n_answerable": 16,
+    "n_oos": 4,
+    "recall": 0.875,
+    "ctx_precision": 0.8020833333333333,
+    "mrr": 0.8020833333333333,
+    "fact_coverage": 0.75,
+    "citation_precision": 0.29166666666666663,
+    "citation_recall": 0.875,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.6875,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.5,
+     0.9375
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.3,
+    "n_answered": 20,
+    "latency_ms": 0.7941119999486546
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9250159999965035,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a74.1",
+      "ADP-2024 \u00a76.1",
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.824536999857628,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a77.4",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7984860000078697,
+     "cited": [
+      "ADP-2024 \u00a73.2",
+      "ADP-2024 \u00a76.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8330370000066978,
+     "cited": [
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a79.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8457440000029237,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "ADP-2024 \u00a78.2",
+      "ISP-2024 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7734680000339722,
+     "cited": [
+      "ISP-2024 \u00a710.1",
+      "ISP-2024 \u00a79.1",
+      "ISP-2024 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.782396999966295,
+     "cited": [
+      "ISP-2024 \u00a79.1",
+      "ADP-2024 \u00a78.4",
+      "ISP-2024 \u00a710.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7885819999273735,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7696419999092541,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7881880000013552,
+     "cited": [
+      "ADP-2024 \u00a79.4",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.774389999946834,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a76.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a78.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7840169997734847,
+     "cited": [
+      "ADP-2024 \u00a77.4",
+      "ADP-2024 \u00a77.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7588209999767059,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a712.1",
+      "ADP-2024 \u00a71.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7527949999257544,
+     "cited": [
+      "ADP-2024 \u00a77.1",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8145509999621936,
+     "cited": [
+      "ISP-2024 \u00a77.1",
+      "ADP-2024 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7789860000002591,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a72.1",
+      "ADP-2024 \u00a77.3",
+      "ADP-2024 \u00a711.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h17",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.7606130000112898,
+     "cited": [
+      "ADP-2024 \u00a712.1",
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a71.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h18",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.7800349998206002,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a71.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.722405999908915,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ISP-2024 \u00a710.1",
+      "ADP-2024 \u00a76.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8265289999371817,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ADP-2024 \u00a73.2",
+      "SCA-CIR-2024-031 \u00a74.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid": {
+   "aggregate": {
+    "n_answerable": 16,
+    "n_oos": 4,
+    "recall": 0.875,
+    "ctx_precision": 0.8125,
+    "mrr": 0.8125,
+    "fact_coverage": 0.75,
+    "citation_precision": 0.29166666666666663,
+    "citation_recall": 0.875,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.6875,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.5,
+     0.9375
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.3,
+    "n_answered": 20,
+    "latency_ms": 0.8952387499789438
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.054880000083358,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a76.1",
+      "SCA-CIR-2024-087 \u00a74.1",
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8446189999631315,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a77.4",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0073619999957373,
+     "cited": [
+      "ADP-2024 \u00a73.2",
+      "ADP-2024 \u00a76.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8610290000206078,
+     "cited": [
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a79.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8804209999198065,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "ADP-2024 \u00a78.2",
+      "ISP-2024 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8774919999723352,
+     "cited": [
+      "ISP-2024 \u00a710.1",
+      "ISP-2024 \u00a71.1",
+      "ISP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8861409999099124,
+     "cited": [
+      "ISP-2024 \u00a79.1",
+      "ADP-2024 \u00a78.4",
+      "ISP-2024 \u00a710.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8397850000392282,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8878779998440223,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a74.3",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9010339999804273,
+     "cited": [
+      "ADP-2024 \u00a79.4",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8929649999345202,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a76.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a78.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.908866000031594,
+     "cited": [
+      "ADP-2024 \u00a77.4",
+      "ADP-2024 \u00a77.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9133300000030431,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a712.1",
+      "ADP-2024 \u00a71.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8748020001121404,
+     "cited": [
+      "ADP-2024 \u00a77.1",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.848163000000568,
+     "cited": [
+      "ISP-2024 \u00a77.1",
+      "ADP-2024 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9585059999608347,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a72.1",
+      "ADP-2024 \u00a77.3",
+      "ADP-2024 \u00a711.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h17",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8514639998793427,
+     "cited": [
+      "ADP-2024 \u00a712.1",
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a71.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h18",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8370839999543023,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1",
+      "ADP-2024 \u00a71.1",
+      "ADP-2024 \u00a79.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8580920000440528,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ISP-2024 \u00a710.1",
+      "ADP-2024 \u00a76.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9208619999299117,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ADP-2024 \u00a73.2",
+      "ADP-2024 \u00a75.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid_plan": {
+   "aggregate": {
+    "n_answerable": 16,
+    "n_oos": 4,
+    "recall": 0.9375,
+    "ctx_precision": 0.8125,
+    "mrr": 0.8125,
+    "fact_coverage": 0.8125,
+    "citation_precision": 0.3125,
+    "citation_recall": 0.9375,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.8125,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.625,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.25,
+    "n_answered": 20,
+    "latency_ms": 1.0030432500172992
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2695989998974255,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a76.1",
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9970870000870491,
+     "cited": [
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a77.3",
+      "ADP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0151200000336758,
+     "cited": [
+      "ADP-2024 \u00a73.2",
+      "ADP-2024 \u00a76.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9257149999939429,
+     "cited": [
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a79.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9225270001707031,
+     "cited": [
+      "ISP-2024 \u00a73.1",
+      "ADP-2024 \u00a78.2",
+      "ISP-2024 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9966999999733162,
+     "cited": [
+      "ISP-2024 \u00a710.1",
+      "ISP-2024 \u00a71.1",
+      "ISP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9236470000359986,
+     "cited": [
+      "ISP-2024 \u00a79.1",
+      "ADP-2024 \u00a78.4",
+      "ISP-2024 \u00a710.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.128566999909708,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0373699999490782,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a74.3",
+      "SCA-CIR-2024-031 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.031785000122909,
+     "cited": [
+      "ADP-2024 \u00a79.4",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "ADP-2024 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.936276000061298,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a76.1",
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a75.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0723290000669294,
+     "cited": [
+      "ADP-2024 \u00a72.1",
+      "ADP-2024 \u00a77.4",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9498540000549838,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a712.1",
+      "ADP-2024 \u00a71.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.044643999989603,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a77.1",
+      "ADP-2024 \u00a77.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9475009998141104,
+     "cited": [
+      "ISP-2024 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9682090001206234,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a72.1",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h17",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9380480000800162,
+     "cited": [
+      "ADP-2024 \u00a712.1",
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a71.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h18",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0210689999894385,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1",
+      "ADP-2024 \u00a71.1",
+      "ADP-2024 \u00a79.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9425989999272133,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ISP-2024 \u00a710.1",
+      "ADP-2024 \u00a76.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.992219000067962,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ADP-2024 \u00a73.2",
+      "ADP-2024 \u00a75.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "full": {
+   "aggregate": {
+    "n_answerable": 16,
+    "n_oos": 4,
+    "recall": 0.9375,
+    "ctx_precision": 0.8125,
+    "mrr": 0.8125,
+    "fact_coverage": 0.875,
+    "citation_precision": 0.71875,
+    "citation_recall": 0.875,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.8125,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.6875,
+     1.0
+    ],
+    "oos_abstain": 1.0,
+    "unsupported_answer_rate": 0.125,
+    "n_answered": 16,
+    "latency_ms": 1.1786121000056937
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2980379999589786,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1075389999177787,
+     "cited": [
+      "ADP-2024 \u00a711.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.15997199998219,
+     "cited": [
+      "ADP-2024 \u00a73.2",
+      "ADP-2024 \u00a79.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.097964999985379,
+     "cited": [
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.065367000023798,
+     "cited": [
+      "ISP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0908219998100321,
+     "cited": [
+      "ISP-2024 \u00a710.1",
+      "ISP-2024 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0787430001073517,
+     "cited": [
+      "ISP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.086261000068589,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1196510000672788,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0956650000935042,
+     "cited": [
+      "ADP-2024 \u00a79.4",
+      "ADP-2024 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0796850000360791,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.3001239999539393,
+     "cited": [
+      "ADP-2024 \u00a77.4"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.6741899999933594,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a710.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.191134000009697,
+     "cited": [
+      "ADP-2024 \u00a77.1",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h15",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1616970000432048,
+     "cited": [
+      "ISP-2024 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a79.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h16",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1532330000818547,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h17",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.926525000068068,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "h18",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.9558030000107465,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "h19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.9403389999533829,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "h20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.9894889999486622,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    }
+   ]
+  }
+ },
+ "test": {
+  "naive": {
+   "aggregate": {
+    "n_answerable": 17,
+    "n_oos": 7,
+    "recall": 0.6666666666666666,
+    "ctx_precision": 0.6813725490196078,
+    "mrr": 0.6813725490196078,
+    "fact_coverage": 0.696078431372549,
+    "citation_precision": 0.2352941176470588,
+    "citation_recall": 0.6078431372549019,
+    "faithfulness": 0.7450980392156863,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.46078431372549017,
+     0.8529411764705882
+    ],
+    "fact_coverage_ci": [
+     0.4901960784313725,
+     0.8823529411764706
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.5,
+    "n_answered": 24,
+    "latency_ms": 0.8417819999948506
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9159929999214,
+     "cited": [
+      "ADP-2024 \u00a77.3",
+      "ADP-2024 \u00a710.2",
+      "ADP-2024 \u00a712.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8886590001111472,
+     "cited": [
+      "ADP-2024 \u00a79.4",
+      "ADP-2024 \u00a75.1",
+      "ADP-2024 \u00a73.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8233129999553057,
+     "cited": [
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a77.3",
+      "ADP-2024 \u00a79.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8322200000066005,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-087 \u00a73.2"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9201199999324672,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a710.1",
+      "SCA-CIR-2024-031 \u00a73.1",
+      "SCA-CIR-2024-031 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2785330001179318,
+     "cited": [
+      "ADP-2024 \u00a71.2",
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a710.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9110380001402518,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7999249999102176,
+     "cited": [
+      "ISP-2024 \u00a72.2",
+      "ISP-2024 \u00a76.3",
+      "ADP-2024 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7959670001582708,
+     "cited": [
+      "ADP-2024 \u00a75.1",
+      "ADP-2024 \u00a75.2",
+      "ADP-2024 \u00a75.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7096820000924708,
+     "cited": [
+      "ISP-2024 \u00a72.2",
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8507210000061605,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a76.2",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a78.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9317509999391405,
+     "cited": [
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a75.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8300249999138032,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a71.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7857749999402586,
+     "cited": [
+      "ISP-2024 \u00a75.1",
+      "ISP-2024 \u00a76.1",
+      "ISP-2024 \u00a710.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t15",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7539529999576189,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a71.1",
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 0.3333333333333333,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 0.3333333333333333,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.3333333333333333,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t16",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8195939999495749,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a76.1",
+      "SCA-CIR-2024-031 \u00a78.1"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t17",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7850309999639649,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a76.2"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7427899998901921,
+     "cited": [
+      "ADP-2024 \u00a711.2",
+      "ADP-2024 \u00a79.4",
+      "ADP-2024 \u00a711.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8817189999490438,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a72.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.7018139999672712,
+     "cited": [
+      "ISP-2024 \u00a710.1",
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a712.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t21",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8748000001332912,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ADP-2024 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t22",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8041529999900376,
+     "cited": [
+      "ADP-2024 \u00a711.1",
+      "SCA-CIR-2024-087 \u00a71.1",
+      "ADP-2024 \u00a79.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t23",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.7595849999688653,
+     "cited": [
+      "ADP-2024 \u00a71.1",
+      "ISP-2024 \u00a72.2",
+      "ADP-2024 \u00a77.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t24",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8056069999611282,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a711.2",
+      "ADP-2024 \u00a77.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "parent_dense": {
+   "aggregate": {
+    "n_answerable": 17,
+    "n_oos": 7,
+    "recall": 0.980392156862745,
+    "ctx_precision": 0.9313725490196078,
+    "mrr": 0.9411764705882353,
+    "fact_coverage": 0.8627450980392156,
+    "citation_precision": 0.392156862745098,
+    "citation_recall": 0.980392156862745,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.9411764705882353,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.6862745098039216,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.2916666666666667,
+    "n_answered": 24,
+    "latency_ms": 0.7859872083410361
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.841481000065869,
+     "cited": [
+      "ADP-2024 \u00a77.3",
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a710.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8040909999635915,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-087 \u00a73.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8165960000496852,
+     "cited": [
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a77.3",
+      "ADP-2024 \u00a74.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8096369999748276,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7726880000973324,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a710.1",
+      "ADP-2024 \u00a79.4",
+      "ADP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7658640000727246,
+     "cited": [
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a71.2",
+      "SCA-CIR-2024-031 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7437440000330753,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7408760000089387,
+     "cited": [
+      "ISP-2024 \u00a72.2",
+      "ISP-2024 \u00a72.3",
+      "ISP-2024 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8125410000729971,
+     "cited": [
+      "ADP-2024 \u00a75.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.804851999987477,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ISP-2024 \u00a72.1",
+      "ISP-2024 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7505730000048061,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7104749998916304,
+     "cited": [
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a78.1",
+      "ISP-2024 \u00a72.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7863330000645874,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7600559999900725,
+     "cited": [
+      "ISP-2024 \u00a75.2",
+      "ISP-2024 \u00a76.1",
+      "ISP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t15",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.795146999962526,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 0.6666666666666666,
+     "ctx_precision": 0.8333333333333333,
+     "mrr": 1.0,
+     "fact_coverage": 0.6666666666666666,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 0.6666666666666666,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t16",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7721059998857527,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a76.2",
+      "ISP-2024 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t17",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7546920001004764,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.3",
+      "SCA-CIR-2024-031 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.7728099999440019,
+     "cited": [
+      "ADP-2024 \u00a711.2",
+      "ADP-2024 \u00a710.1",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8196219999945242,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a72.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8178389999784486,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a712.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t21",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.7249089999277203,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ADP-2024 \u00a79.2",
+      "SCA-CIR-2024-031 \u00a74.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t22",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.7767260001401155,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a72.1",
+      "ADP-2024 \u00a711.1",
+      "ADP-2024 \u00a79.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t23",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8820619999596602,
+     "cited": [
+      "ADP-2024 \u00a71.1",
+      "ADP-2024 \u00a76.1",
+      "ISP-2024 \u00a72.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t24",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.8279730000140262,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a77.1",
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a77.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid": {
+   "aggregate": {
+    "n_answerable": 17,
+    "n_oos": 7,
+    "recall": 0.980392156862745,
+    "ctx_precision": 0.9313725490196078,
+    "mrr": 0.9411764705882353,
+    "fact_coverage": 0.8627450980392156,
+    "citation_precision": 0.392156862745098,
+    "citation_recall": 0.980392156862745,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.9411764705882353,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.6862745098039216,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.2916666666666667,
+    "n_answered": 24,
+    "latency_ms": 1.056781791670384
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9492590000945711,
+     "cited": [
+      "ADP-2024 \u00a77.3",
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a710.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9487980000812968,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9860659999958443,
+     "cited": [
+      "ADP-2024 \u00a72.1",
+      "ADP-2024 \u00a73.1",
+      "ADP-2024 \u00a711.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.4163780000444604,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9326140000212035,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a710.1",
+      "ADP-2024 \u00a79.4",
+      "ADP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9888620000992887,
+     "cited": [
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a71.2",
+      "SCA-CIR-2024-031 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9151229999133648,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9063799999466937,
+     "cited": [
+      "ISP-2024 \u00a72.2",
+      "ISP-2024 \u00a72.3",
+      "ISP-2024 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8812800000441712,
+     "cited": [
+      "ADP-2024 \u00a75.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8867900000950613,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ISP-2024 \u00a72.1",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9583359998259766,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.8640629999945304,
+     "cited": [
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a78.1",
+      "ISP-2024 \u00a72.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.004098999942471,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a74.1",
+      "ADP-2024 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9207790000118621,
+     "cited": [
+      "ISP-2024 \u00a75.2",
+      "ISP-2024 \u00a76.1",
+      "ISP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t15",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.3233450000598168,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 0.6666666666666666,
+     "ctx_precision": 0.8333333333333333,
+     "mrr": 1.0,
+     "fact_coverage": 0.6666666666666666,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 0.6666666666666666,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t16",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.9290800000817399,
+     "cited": [
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a76.2",
+      "ISP-2024 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t17",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.5808189998551825,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.3",
+      "SCA-CIR-2024-031 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0890350000636317,
+     "cited": [
+      "ADP-2024 \u00a711.2",
+      "ADP-2024 \u00a710.1",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0997680000173204,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a79.4"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9491319999597181,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ADP-2024 \u00a79.1",
+      "ISP-2024 \u00a710.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t21",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0242309999739518,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a77.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t22",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9251869998934126,
+     "cited": [
+      "ADP-2024 \u00a711.1",
+      "SCA-CIR-2024-087 \u00a72.1",
+      "ADP-2024 \u00a79.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t23",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9612820000484135,
+     "cited": [
+      "ADP-2024 \u00a71.1",
+      "ADP-2024 \u00a76.1",
+      "ADP-2024 \u00a77.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t24",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9220570000252337,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a77.1",
+      "ADP-2024 \u00a711.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid_plan": {
+   "aggregate": {
+    "n_answerable": 17,
+    "n_oos": 7,
+    "recall": 1.0,
+    "ctx_precision": 0.9411764705882353,
+    "mrr": 0.9411764705882353,
+    "fact_coverage": 0.8823529411764706,
+    "citation_precision": 0.41176470588235287,
+    "citation_recall": 1.0,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.7058823529411765,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.2916666666666667,
+    "n_answered": 24,
+    "latency_ms": 1.1912035833366492
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.064510999981394,
+     "cited": [
+      "ADP-2024 \u00a77.3",
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9774920001746068,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a75.1",
+      "SCA-CIR-2024-087 \u00a73.2",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.1047279998592785,
+     "cited": [
+      "ADP-2024 \u00a72.1",
+      "ADP-2024 \u00a73.1",
+      "ADP-2024 \u00a711.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.3621039998952256,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-087 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.3653550000753967,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a710.1",
+      "ADP-2024 \u00a79.4",
+      "ADP-2024 \u00a79.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2291749999349122,
+     "cited": [
+      "ISP-2024 \u00a71.1",
+      "ADP-2024 \u00a71.2",
+      "SCA-CIR-2024-031 \u00a74.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2070369999719333,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0344229999645904,
+     "cited": [
+      "ISP-2024 \u00a72.2",
+      "ISP-2024 \u00a72.3",
+      "ISP-2024 \u00a77.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0303509999403104,
+     "cited": [
+      "ADP-2024 \u00a75.1",
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0197440001320501,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ISP-2024 \u00a74.3",
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9531529999549093,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a79.1",
+      "SCA-CIR-2024-031 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9315889999470528,
+     "cited": [
+      "ADP-2024 \u00a75.3",
+      "ADP-2024 \u00a78.1",
+      "ISP-2024 \u00a72.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1407769999323136,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "ADP-2024 \u00a72.1",
+      "ADP-2024 \u00a74.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1460530000704239,
+     "cited": [
+      "ISP-2024 \u00a75.2",
+      "ISP-2024 \u00a76.1",
+      "ISP-2024 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t15",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0735900000327092,
+     "cited": [
+      "ADP-2024 \u00a77.3",
+      "SCA-CIR-2024-087 \u00a73.1",
+      "SCA-CIR-2024-087 \u00a73.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t16",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.9917710000072475,
+     "cited": [
+      "ISP-2024 \u00a76.2",
+      "ISP-2024 \u00a76.3",
+      "ISP-2024 \u00a76.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t17",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.3241830000415575,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a74.3",
+      "SCA-CIR-2024-031 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2527250000857748,
+     "cited": [
+      "ADP-2024 \u00a711.2",
+      "ADP-2024 \u00a710.1",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.3470620000362032,
+     "cited": [
+      "ADP-2024 \u00a79.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a79.4"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0083269999086042,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ADP-2024 \u00a79.1",
+      "ISP-2024 \u00a710.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t21",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0040330000720132,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a73.1",
+      "ADP-2024 \u00a79.2",
+      "ADP-2024 \u00a77.3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t22",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0492600000588936,
+     "cited": [
+      "ADP-2024 \u00a711.1",
+      "SCA-CIR-2024-087 \u00a72.1",
+      "ADP-2024 \u00a79.1"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t23",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.9752140000500731,
+     "cited": [
+      "ADP-2024 \u00a71.1",
+      "ADP-2024 \u00a76.1",
+      "ADP-2024 \u00a77.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t24",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 0.996228999952109,
+     "cited": [
+      "ADP-2024 \u00a78.1",
+      "SCA-CIR-2024-031 \u00a77.1",
+      "ADP-2024 \u00a711.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "full": {
+   "aggregate": {
+    "n_answerable": 17,
+    "n_oos": 7,
+    "recall": 1.0,
+    "ctx_precision": 0.9411764705882353,
+    "mrr": 0.9411764705882353,
+    "fact_coverage": 0.8431372549019607,
+    "citation_precision": 0.8666666666666667,
+    "citation_recall": 0.8431372549019607,
+    "faithfulness": 1.0,
+    "false_refusal": 0.11764705882352941,
+    "recall_ci": [
+     1.0,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.6666666666666666,
+     1.0
+    ],
+    "oos_abstain": 0.8571428571428571,
+    "unsupported_answer_rate": 0.0625,
+    "n_answered": 16,
+    "latency_ms": 1.0725767500048278
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9523820000367778,
+     "cited": [
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "exact_ref",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 0.9239369999249902,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a75.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.8945850000827704,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1275389999809704,
+     "cited": [
+      "SCA-CIR-2024-087 \u00a71.1",
+      "SCA-CIR-2024-087 \u00a73.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": true,
+     "latency_ms": 0.9048040001289337,
+     "cited": [],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_recall": 0.0,
+     "false_refusal": 1.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": true,
+     "latency_ms": 0.8494119999795657,
+     "cited": [],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_recall": 0.0,
+     "false_refusal": 1.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.028656000016781,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a78.1",
+      "SCA-CIR-2024-087 \u00a71.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.2066330000379821,
+     "cited": [
+      "ISP-2024 \u00a72.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1667029998534417,
+     "cited": [
+      "ADP-2024 \u00a75.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t10",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1439329998665926,
+     "cited": [
+      "ISP-2024 \u00a72.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t11",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0529439998663292,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a77.1",
+      "SCA-CIR-2024-031 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t12",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0399899999811169,
+     "cited": [
+      "ADP-2024 \u00a75.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t13",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.1965359999521752,
+     "cited": [
+      "ADP-2024 \u00a78.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t14",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0236449999183606,
+     "cited": [
+      "ISP-2024 \u00a75.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t15",
+     "cat": "cross_doc",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0581120001234012,
+     "cited": [
+      "ADP-2024 \u00a77.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.3333333333333333,
+     "citation_precision": 1.0,
+     "citation_recall": 0.3333333333333333,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t16",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.8739480000249387,
+     "cited": [
+      "ISP-2024 \u00a76.2",
+      "ISP-2024 \u00a76.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t17",
+     "cat": "compound",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.8806450001420671,
+     "cited": [
+      "SCA-CIR-2024-031 \u00a74.2",
+      "SCA-CIR-2024-031 \u00a71.1",
+      "SCA-CIR-2024-031 \u00a74.3",
+      "ISP-2024 \u00a72.1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t18",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.0616640000762345,
+     "cited": [
+      "ADP-2024 \u00a711.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t19",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.873287999979766,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "t20",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.8396940000920949,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "t21",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.8316240000567632,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "t22",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.9195259999614791,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "t23",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.0053980000748197,
+     "cited": [
+      "ISP-2024 \u00a72.3",
+      "ADP-2024 \u00a77.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t24",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 0.8862439999575145,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    }
+   ]
+  }
+ }
+}

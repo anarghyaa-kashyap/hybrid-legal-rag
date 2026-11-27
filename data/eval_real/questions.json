@@ -1,0 +1,112 @@
+[
+ {
+  "id": "d01",
+  "cat": "lookup",
+  "q": "What is the maximum penalty in the DPDP Act for failing to take reasonable security safeguards to prevent a personal data breach?",
+  "gold": [
+   "DPDP-2023 Schedule item 1"
+  ],
+  "facts": [
+   "two hundred and fifty crore"
+  ]
+ },
+ {
+  "id": "d02",
+  "cat": "lookup",
+  "q": "Can a Data Fiduciary track or monitor the behaviour of children?",
+  "gold": [
+   "DPDP-2023 §9"
+  ],
+  "facts": [
+   "behavioural monitoring"
+  ]
+ },
+ {
+  "id": "d03",
+  "cat": "lookup",
+  "q": "Can a Data Principal withdraw consent at any time?",
+  "gold": [
+   "DPDP-2023 §6"
+  ],
+  "facts": [
+   "at any time"
+  ]
+ },
+ {
+  "id": "d04",
+  "cat": "lookup",
+  "q": "What must a Significant Data Fiduciary appoint?",
+  "gold": [
+   "DPDP-2023 §10"
+  ],
+  "facts": [
+   "Data Protection Officer",
+   "independent data auditor"
+  ]
+ },
+ {
+  "id": "d05",
+  "cat": "lookup",
+  "q": "Who must be informed if there is a personal data breach?",
+  "gold": [
+   "DPDP-2023 §8"
+  ],
+  "facts": [
+   "Board",
+   "affected Data Principal"
+  ]
+ },
+ {
+  "id": "d06",
+  "cat": "lookup",
+  "q": "Which CSPs can an RE use for cloud services?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P9.9",
+   "SEBI-CLOUD-2023 Item P2.2"
+  ],
+  "facts": [
+   "MeitY empaneled"
+  ]
+ },
+ {
+  "id": "d07",
+  "cat": "lookup",
+  "q": "Where must RE data on the cloud reside?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P3.4"
+  ],
+  "facts": [
+   "legal boundaries of India"
+  ]
+ },
+ {
+  "id": "d08",
+  "cat": "lookup",
+  "q": "Which agencies must a cybersecurity incident be notified to under the CSCRF?",
+  "gold": [
+   "SEBI-CSCRF-2024 Standard RS.CO.S2"
+  ],
+  "facts": [
+   "CERT-In",
+   "NCIIPC"
+  ]
+ },
+ {
+  "id": "d09",
+  "cat": "lookup",
+  "q": "What does the Cloud Framework require in an exit strategy's expunging clause?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P7.8"
+  ],
+  "facts": [
+   "permanently erase"
+  ]
+ },
+ {
+  "id": "d10",
+  "cat": "out_of_scope",
+  "q": "What is the maternity leave policy for employees?",
+  "gold": [],
+  "facts": []
+ }
+]

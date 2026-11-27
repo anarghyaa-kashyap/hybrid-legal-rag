@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t01",
+  "cat": "paraphrase",
+  "q": "Within what period must the RE submit a cloud implementation roadmap after the framework is issued?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P9.16",
+   "SEBI-CLOUD-2023 §4"
+  ],
+  "facts": [
+   "three (3) months"
+  ]
+ },
+ {
+  "id": "t02",
+  "cat": "paraphrase",
+  "q": "What happens if a CSP loses its MeitY empanelment?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P7.13"
+  ],
+  "facts": [
+   "6 (six) month"
+  ]
+ },
+ {
+  "id": "t03",
+  "cat": "paraphrase",
+  "q": "How must sensitive data in transit be protected on the cloud?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P6.26"
+  ],
+  "facts": [
+   "TLS"
+  ]
+ },
+ {
+  "id": "t04",
+  "cat": "paraphrase",
+  "q": "What does section 8(6) of the DPDP Act say?",
+  "gold": [
+   "DPDP-2023 §8"
+  ],
+  "facts": [
+   "intimation of such breach"
+  ]
+ },
+ {
+  "id": "t05",
+  "cat": "paraphrase",
+  "q": "What can a Data Principal do before escalating a grievance to the Board?",
+  "gold": [
+   "DPDP-2023 §13"
+  ],
+  "facts": [
+   "exhaust the opportunity"
+  ]
+ },
+ {
+  "id": "t06",
+  "cat": "paraphrase",
+  "q": "Which auditors should perform VAPT for market infrastructure SOC activities?",
+  "gold": [
+   "SEBI-CSCRF-2024 Box Item 11"
+  ],
+  "facts": [
+   "CERT-In empanelled"
+  ]
+ },
+ {
+  "id": "t07",
+  "cat": "paraphrase",
+  "q": "Who is responsible for approving the cloud governance model?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P1.5"
+  ],
+  "facts": [
+   "Board"
+  ]
+ },
+ {
+  "id": "t08",
+  "cat": "paraphrase",
+  "q": "What is the process if a Data Principal dies?",
+  "gold": [
+   "DPDP-2023 §14"
+  ],
+  "facts": [
+   "death or incapacity"
+  ]
+ },
+ {
+  "id": "t09",
+  "cat": "out_of_scope",
+  "q": "What are the KYC record retention rules for brokers?",
+  "gold": [],
+  "facts": []
+ },
+ {
+  "id": "t10",
+  "cat": "out_of_scope",
+  "q": "What is the intermediary liability regime for social media?",
+  "gold": [],
+  "facts": []
+ }
+]

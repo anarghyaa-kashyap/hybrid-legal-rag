@@ -1,0 +1,32 @@
+@doc_id: SCA-CIR-2024-087
+@title: SCA Circular on Client Grievance Redressal (fictional demo circular)
+@type: regulatory_circular
+@aliases: sca/cir/2024/087; sca-cir-2024-087; grievance circular; client grievance circular; grievance redressal circular; circular 087; 2024/087
+@label: Para
+
+Para 1.1 Applicability
+This Circular applies to all regulated intermediaries dealing with retail clients.
+
+Para 2.1 Grievance Officer
+Every regulated entity shall designate a Grievance Officer. The name and contact details of the Grievance Officer shall be displayed on the website and on contract notes.
+
+Para 3.1 Acknowledgement
+Every complaint shall be acknowledged within 24 hours of receipt.
+
+Para 3.2 Resolution Timeline
+Every complaint shall be resolved within 21 days of receipt. If more time is required, the client shall be informed in writing along with the reasons for the delay.
+
+Para 4.1 Escalation
+Where the client is not satisfied with the resolution, the matter shall be escalated to the head of compliance within 7 days of the client's request.
+
+Para 5.1 Complaint Register
+A register of all complaints, including the action taken, shall be maintained in electronic form for 5 years.
+
+Para 6.1 Reporting to the Authority
+A grievance report shall be submitted to the Authority within 7 days of the end of every month.
+
+Para 7.1 Compensation
+For delay beyond 21 days in a complaint involving an unauthorised transaction, the regulated entity shall compensate the client at the rate of Rs 100 per day of delay.
+
+Para 8.1 Online Dispute Resolution
+A client who has exhausted the internal escalation may approach the online dispute resolution platform designated by the Authority.

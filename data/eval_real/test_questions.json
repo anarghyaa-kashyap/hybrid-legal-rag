@@ -1,0 +1,121 @@
+[
+ {
+  "id": "b01",
+  "cat": "paraphrase",
+  "q": "What must a Data Fiduciary do when a Data Principal withdraws consent?",
+  "gold": [
+   "DPDP-2023 \u00a76",
+   "DPDP-2023 \u00a78"
+  ],
+  "facts": [
+   "erase"
+  ]
+ },
+ {
+  "id": "b02",
+  "cat": "paraphrase",
+  "q": "How must REs treat the SOC under the CSCRF \u2014 what should it cover?",
+  "gold": [
+   "SEBI-CSCRF-2024 Standard DE.CM.S1"
+  ],
+  "facts": [
+   "network, endpoints"
+  ]
+ },
+ {
+  "id": "b03",
+  "cat": "paraphrase",
+  "q": "Who bears responsibility for compliance when services are outsourced to a CSP?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P4.2",
+   "SEBI-CLOUD-2023 Item P7.13",
+   "SEBI-CLOUD-2023 Item P9.7"
+  ],
+  "facts": [
+   "solely accountable"
+  ]
+ },
+ {
+  "id": "b04",
+  "cat": "paraphrase",
+  "q": "Is a recovery plan with cyber-scenario classifications needed?",
+  "gold": [
+   "SEBI-CSCRF-2024 Standard RC.RP.S1"
+  ],
+  "facts": [
+   "cyber-scenario based classifications"
+  ]
+ },
+ {
+  "id": "b05",
+  "cat": "paraphrase",
+  "q": "What exemption lets a person's data be processed in a medical emergency?",
+  "gold": [
+   "DPDP-2023 \u00a77"
+  ],
+  "facts": [
+   "medical emergency"
+  ]
+ },
+ {
+  "id": "b06",
+  "cat": "paraphrase",
+  "q": "Can SEBI require annual approval of IT data by the board?",
+  "gold": [
+   "SEBI-CSCRF-2024 Box Item 10"
+  ],
+  "facts": [
+   "annually"
+  ]
+ },
+ {
+  "id": "b07",
+  "cat": "paraphrase",
+  "q": "Which transfer restrictions can the Centre impose on data leaving India?",
+  "gold": [
+   "DPDP-2023 \u00a716"
+  ],
+  "facts": [
+   "restrict the transfer"
+  ]
+ },
+ {
+  "id": "b08",
+  "cat": "paraphrase",
+  "q": "What did the framework say about MFA for cloud access?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P6.19"
+  ],
+  "facts": [
+   "multi"
+  ]
+ },
+ {
+  "id": "b09",
+  "cat": "out_of_scope",
+  "q": "What is the penalty for insider trading under SEBI regulations?",
+  "gold": [],
+  "facts": []
+ },
+ {
+  "id": "b10",
+  "cat": "out_of_scope",
+  "q": "What are the HIPAA requirements for health records?",
+  "gold": [],
+  "facts": []
+ },
+ {
+  "id": "b11",
+  "cat": "out_of_scope",
+  "q": "How do I file an income tax return?",
+  "gold": [],
+  "facts": []
+ },
+ {
+  "id": "b12",
+  "cat": "out_of_scope",
+  "q": "What is the notice period for resigning from a company?",
+  "gold": [],
+  "facts": []
+ }
+]

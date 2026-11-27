@@ -1,0 +1,22 @@
+[
+ {"id":"h01","cat":"paraphrase","q":"What's the timeframe for letting the regulator know that a client's data was compromised at our cloud vendor?","gold":["SCA-CIR-2024-031 §8.2"],"facts":["6 hours"]},
+ {"id":"h02","cat":"paraphrase","q":"Who is the DPO answerable to?","gold":["ADP-2024 §11.1"],"facts":["Managing Director"]},
+ {"id":"h03","cat":"paraphrase","q":"Is it okay to process someone's data without asking them if a court orders it?","gold":["ADP-2024 §3.2"],"facts":["court order"]},
+ {"id":"h04","cat":"paraphrase","q":"In which languages must the privacy notice be offered?","gold":["ADP-2024 §4.1"],"facts":["English"]},
+ {"id":"h05","cat":"paraphrase","q":"How many failed logins before an account gets locked?","gold":["ISP-2024 §3.1"],"facts":["5 failed attempts"]},
+ {"id":"h06","cat":"paraphrase","q":"What recovery time objective applies to critical systems?","gold":["ISP-2024 §10.1"],"facts":["4 hours"]},
+ {"id":"h07","cat":"paraphrase","q":"How often do we have to test restoring from backups?","gold":["ISP-2024 §9.1"],"facts":["quarter"]},
+ {"id":"h08","cat":"paraphrase","q":"What compensation does a client get when a complaint about an unauthorised transaction drags on?","gold":["SCA-CIR-2024-087 §7.1"],"facts":["Rs 100"]},
+ {"id":"h09","cat":"paraphrase","q":"Can a service provider hand part of the work to another company without our permission?","gold":["SCA-CIR-2024-031 §4.3"],"facts":["prior written consent"]},
+ {"id":"h10","cat":"paraphrase","q":"How long must we keep the register of breaches, even minor ones?","gold":["ADP-2024 §9.4"],"facts":["six years"]},
+ {"id":"h11","cat":"paraphrase","q":"By when must the monthly complaint report reach the Authority?","gold":["SCA-CIR-2024-087 §6.1"],"facts":["7 days"]},
+ {"id":"h12","cat":"paraphrase","q":"Who can act for a person who has died when it comes to their data rights?","gold":["ADP-2024 §7.4"],"facts":["nominate"]},
+ {"id":"h13","cat":"paraphrase","q":"What happens to an employee who violates the data protection policy?","gold":["ADP-2024 §12.1"],"facts":["disciplinary action"]},
+ {"id":"h14","cat":"paraphrase","q":"How long do we have to give someone a summary of the data we hold on them?","gold":["ADP-2024 §7.1"],"facts":["15 days"]},
+ {"id":"h15","cat":"paraphrase","q":"What are the rules on shared logins for external suppliers?","gold":["ISP-2024 §7.1"],"facts":["Shared accounts are prohibited"]},
+ {"id":"h16","cat":"paraphrase","q":"Where must the grievance officer's contact details be displayed?","gold":["SCA-CIR-2024-087 §2.1"],"facts":["website"]},
+ {"id":"h17","cat":"out_of_scope","q":"What is the dress code policy for employees?","gold":[],"facts":[]},
+ {"id":"h18","cat":"out_of_scope","q":"What interest rate does the Company pay on fixed deposits?","gold":[],"facts":[]},
+ {"id":"h19","cat":"out_of_scope","q":"How is the CEO's annual bonus determined?","gold":[],"facts":[]},
+ {"id":"h20","cat":"out_of_scope","q":"What does the HIPAA privacy rule require for medical records?","gold":[],"facts":[]}
+]

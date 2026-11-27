@@ -1,0 +1,4376 @@
+{
+ "dev": {
+  "naive": {
+   "aggregate": {
+    "n_answerable": 9,
+    "n_oos": 1,
+    "recall": 0.8888888888888888,
+    "ctx_precision": 0.6759259259259259,
+    "mrr": 0.6759259259259259,
+    "fact_coverage": 0.5555555555555556,
+    "citation_precision": 0.2592592592592593,
+    "citation_recall": 0.7777777777777778,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.6666666666666666,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.2777777777777778,
+     0.8333333333333334
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.3,
+    "n_answered": 10,
+    "latency_ms": 3.080776299999144
+   },
+   "rows": [
+    {
+     "id": "d01",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.364143000000098,
+     "cited": [
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 Schedule item 1",
+      "DPDP-2023 Schedule item 2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d02",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.066187999999471,
+     "cited": [
+      "DPDP-2023 \u00a79",
+      "DPDP-2023 \u00a711",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d03",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.4594719999958556,
+     "cited": [
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d04",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.1957620000007125,
+     "cited": [
+      "DPDP-2023 \u00a710",
+      "DPDP-2023 \u00a72",
+      "DPDP-2023 \u00a717"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d05",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.9388680000010936,
+     "cited": [
+      "DPDP-2023 \u00a727",
+      "DPDP-2023 \u00a72",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d06",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.589646999997086,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P2.1",
+      "SEBI-CSCRF-2024 Box Item 10",
+      "SEBI-CLOUD-2023 Item P6.18"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d07",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.6649209999973777,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 10",
+      "SEBI-CLOUD-2023 Item P6.26",
+      "SEBI-CLOUD-2023 Item P3.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d08",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.6209179999980847,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RS.CO.S2",
+      "SEBI-CSCRF-2024 Box Item 12",
+      "SEBI-CSCRF-2024 Standard RS.CO.S3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d09",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.42465200000197,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.8",
+      "SEBI-CLOUD-2023 Item P6.8",
+      "SEBI-CLOUD-2023 Item P1.11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.48319199999969,
+     "cited": [
+      "SEBI-CSCRF-2024 Objective GV.PO.O",
+      "SEBI-CSCRF-2024 Standard GV.PO.S4",
+      "SEBI-CSCRF-2024 Standard GV.PO.S2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "parent_dense": {
+   "aggregate": {
+    "n_answerable": 9,
+    "n_oos": 1,
+    "recall": 0.8888888888888888,
+    "ctx_precision": 0.7777777777777778,
+    "mrr": 0.7777777777777778,
+    "fact_coverage": 0.6111111111111112,
+    "citation_precision": 0.2962962962962963,
+    "citation_recall": 0.8888888888888888,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.6666666666666666,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.3333333333333333,
+     0.8888888888888888
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.2,
+    "n_answered": 10,
+    "latency_ms": 3.4276828999992404
+   },
+   "rows": [
+    {
+     "id": "d01",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.519816000001953,
+     "cited": [
+      "DPDP-2023 Schedule item 1",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 Schedule item 2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d02",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.662258999999835,
+     "cited": [
+      "DPDP-2023 \u00a79",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a710"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d03",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.392791000004337,
+     "cited": [
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d04",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.0931799999945895,
+     "cited": [
+      "DPDP-2023 \u00a710",
+      "DPDP-2023 \u00a72",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d05",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.4554910000004213,
+     "cited": [
+      "DPDP-2023 \u00a733",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 Schedule item 2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d06",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.78366699999566,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.18",
+      "SEBI-CLOUD-2023 Item P2.1",
+      "SEBI-CLOUD-2023 Item P4.1"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d07",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.009992999999156,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P3.4",
+      "SEBI-CLOUD-2023 Item P3.1",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d08",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.645446999995471,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RS.CO.S2",
+      "SEBI-CSCRF-2024 Standard RS.AN.S3",
+      "SEBI-CSCRF-2024 Box Item 12"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d09",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.466679000001193,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.8",
+      "SEBI-CLOUD-2023 Item P7.8",
+      "SEBI-CLOUD-2023 Item P1.11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.247505999999788,
+     "cited": [
+      "SEBI-CSCRF-2024 Objective GV.PO.O",
+      "SEBI-CSCRF-2024 Standard GV.PO.S1",
+      "SEBI-CSCRF-2024 Standard GV.PO.S4"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid": {
+   "aggregate": {
+    "n_answerable": 9,
+    "n_oos": 1,
+    "recall": 0.9444444444444444,
+    "ctx_precision": 0.787037037037037,
+    "mrr": 0.787037037037037,
+    "fact_coverage": 0.7222222222222222,
+    "citation_precision": 0.2962962962962963,
+    "citation_recall": 0.8333333333333334,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.8333333333333334,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.4444444444444444,
+     0.9444444444444444
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.2,
+    "n_answered": 10,
+    "latency_ms": 3.7197758000012016
+   },
+   "rows": [
+    {
+     "id": "d01",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.555720000002594,
+     "cited": [
+      "DPDP-2023 Schedule item 1",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 Schedule item 2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d02",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.052699999999021,
+     "cited": [
+      "DPDP-2023 \u00a79",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a710"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d03",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.287550000000806,
+     "cited": [
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d04",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.093257000004513,
+     "cited": [
+      "DPDP-2023 \u00a710",
+      "DPDP-2023 \u00a72",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d05",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.48143200000095,
+     "cited": [
+      "DPDP-2023 \u00a733",
+      "DPDP-2023 Schedule item 2",
+      "DPDP-2023 \u00a727"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d06",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.27074300000163,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.18",
+      "SEBI-CLOUD-2023 Item P2.1",
+      "SEBI-CLOUD-2023 Item P9.9"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d07",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.3228929999999934,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P3.4",
+      "SEBI-CLOUD-2023 Item P3.1",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d08",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.3735650000004114,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RS.CO.S2",
+      "SEBI-CSCRF-2024 Box Item 12",
+      "SEBI-CSCRF-2024 Standard RS.AN.S3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d09",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.6176420000018084,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.8",
+      "SEBI-CLOUD-2023 Item P7.8",
+      "SEBI-CLOUD-2023 Item P1.10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.1422560000002875,
+     "cited": [
+      "SEBI-CSCRF-2024 Objective GV.PO.O",
+      "SEBI-CSCRF-2024 Standard GV.PO.S1",
+      "SEBI-CSCRF-2024 Box Item 7"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid_plan": {
+   "aggregate": {
+    "n_answerable": 9,
+    "n_oos": 1,
+    "recall": 0.9444444444444444,
+    "ctx_precision": 0.8148148148148148,
+    "mrr": 0.8148148148148148,
+    "fact_coverage": 0.6111111111111112,
+    "citation_precision": 0.3333333333333333,
+    "citation_recall": 0.9444444444444444,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.8333333333333334,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.3333333333333333,
+     0.8888888888888888
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.1,
+    "n_answered": 10,
+    "latency_ms": 3.9039675000001495
+   },
+   "rows": [
+    {
+     "id": "d01",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 5.44846099999674,
+     "cited": [
+      "DPDP-2023 Schedule item 1",
+      "DPDP-2023 \u00a733",
+      "DPDP-2023 Schedule item 2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d02",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.085137999997102,
+     "cited": [
+      "DPDP-2023 \u00a79",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a710"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d03",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.252694000001611,
+     "cited": [
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d04",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.123613999997389,
+     "cited": [
+      "DPDP-2023 \u00a710",
+      "DPDP-2023 \u00a72",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d05",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.111370000000392,
+     "cited": [
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a714"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d06",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.205836000002904,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.18",
+      "SEBI-CLOUD-2023 Item P2.1",
+      "SEBI-CLOUD-2023 Item P9.9"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d07",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.4093120000022736,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P3.2",
+      "SEBI-CLOUD-2023 Item P3.4",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d08",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.368173000001917,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RS.CO.S2",
+      "SEBI-CSCRF-2024 Box Item 12",
+      "SEBI-CSCRF-2024 Standard RS.AN.S3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d09",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.9066999999981533,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.8",
+      "SEBI-CLOUD-2023 Item P7.8",
+      "SEBI-CLOUD-2023 Item P1.11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.128377000003013,
+     "cited": [
+      "SEBI-CSCRF-2024 Objective GV.PO.O",
+      "SEBI-CSCRF-2024 Standard GV.PO.S1",
+      "SEBI-CSCRF-2024 Box Item 7"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "full": {
+   "aggregate": {
+    "n_answerable": 9,
+    "n_oos": 1,
+    "recall": 0.9444444444444444,
+    "ctx_precision": 0.8148148148148148,
+    "mrr": 0.8148148148148148,
+    "fact_coverage": 0.7222222222222222,
+    "citation_precision": 0.7592592592592592,
+    "citation_recall": 0.8333333333333334,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.8333333333333334,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.4444444444444444,
+     1.0
+    ],
+    "oos_abstain": 1.0,
+    "unsupported_answer_rate": 0.1111111111111111,
+    "n_answered": 9,
+    "latency_ms": 4.220230699999306
+   },
+   "rows": [
+    {
+     "id": "d01",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.900201999994636,
+     "cited": [
+      "DPDP-2023 Schedule item 1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d02",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.733599000001476,
+     "cited": [
+      "DPDP-2023 \u00a79"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d03",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.875488999996236,
+     "cited": [
+      "DPDP-2023 \u00a76"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d04",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.523297999998732,
+     "cited": [
+      "DPDP-2023 \u00a710"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.5,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d05",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.917006999999529,
+     "cited": [
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d06",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.7094490000022518,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P2.1",
+      "SEBI-CLOUD-2023 Item P9.9"
+     ],
+     "recall": 0.5,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d07",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.778320000005664,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P3.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d08",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.007790999999372,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RS.CO.S2",
+      "SEBI-CSCRF-2024 Box Item 12",
+      "SEBI-CLOUD-2023 Item P6.7"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d09",
+     "cat": "lookup",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.064497999998196,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.8"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "d10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 2.6926539999969634,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    }
+   ]
+  }
+ },
+ "heldout": {
+  "naive": {
+   "aggregate": {
+    "n_answerable": 6,
+    "n_oos": 2,
+    "recall": 0.8333333333333334,
+    "ctx_precision": 0.4305555555555556,
+    "mrr": 0.4305555555555556,
+    "fact_coverage": 0.5,
+    "citation_precision": 0.2222222222222222,
+    "citation_recall": 0.6666666666666666,
+    "faithfulness": 0.9444444444444443,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.5,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.16666666666666666,
+     0.8333333333333334
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.5,
+    "n_answered": 8,
+    "latency_ms": 2.4684463750004326
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.057270000000557,
+     "cited": [
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a717",
+      "DPDP-2023 \u00a711"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.7282940000006306,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.26",
+      "SEBI-CLOUD-2023 Item P6.27",
+      "SEBI-CLOUD-2023 Item P6.5"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.3369290000019305,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.16",
+      "SEBI-CLOUD-2023 \u00a74",
+      "SEBI-CLOUD-2023 \u00a75"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1402180000009707,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P2.1",
+      "SEBI-CLOUD-2023 Item P6.12",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 0.6666666666666666,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1835770000038224,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.11",
+      "SEBI-CLOUD-2023 Item P7.4",
+      "SEBI-CSCRF-2024 Standard GV.SC.S3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.0309099999984426,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 9",
+      "SEBI-CSCRF-2024 Standard PR.DS.S2",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.1445139999975993,
+     "cited": [
+      "DPDP-2023 \u00a727",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 Schedule item 2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h08",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.125858999999508,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P4.2",
+      "SEBI-CLOUD-2023 Item P5.4",
+      "SEBI-CLOUD-2023 Item P9.7"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "parent_dense": {
+   "aggregate": {
+    "n_answerable": 6,
+    "n_oos": 2,
+    "recall": 0.6666666666666666,
+    "ctx_precision": 0.3611111111111111,
+    "mrr": 0.3611111111111111,
+    "fact_coverage": 0.5,
+    "citation_precision": 0.2222222222222222,
+    "citation_recall": 0.6666666666666666,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.3333333333333333,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.16666666666666666,
+     0.8333333333333334
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.5,
+    "n_answered": 8,
+    "latency_ms": 2.4761732499993805
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.0262699999994425,
+     "cited": [
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a74",
+      "DPDP-2023 \u00a716"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.677743999999649,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.27",
+      "SEBI-CLOUD-2023 Item P6.5",
+      "SEBI-CLOUD-2023 Item P6.26"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.330899000000386,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.8",
+      "SEBI-CLOUD-2023 \u00a72",
+      "SEBI-CLOUD-2023 Item P9.16"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1088869999985604,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.2",
+      "SEBI-CLOUD-2023 Item P2.1",
+      "SEBI-CLOUD-2023 Item P3.3"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.279772999997931,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.11"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.523177999997017,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 9",
+      "SEBI-CSCRF-2024 Standard PR.DS.S2",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.3692270000026383,
+     "cited": [
+      "DPDP-2023 Schedule item 1",
+      "DPDP-2023 Schedule item 2",
+      "DPDP-2023 \u00a727"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h08",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.4934079999994196,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.7",
+      "DPDP-2023 \u00a78",
+      "SEBI-CLOUD-2023 Item P4.2"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid": {
+   "aggregate": {
+    "n_answerable": 6,
+    "n_oos": 2,
+    "recall": 0.8333333333333334,
+    "ctx_precision": 0.47222222222222215,
+    "mrr": 0.47222222222222215,
+    "fact_coverage": 0.6666666666666666,
+    "citation_precision": 0.27777777777777773,
+    "citation_recall": 0.8333333333333334,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.5,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.3333333333333333,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.375,
+    "n_answered": 8,
+    "latency_ms": 3.2829442500013073
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.23689700000196,
+     "cited": [
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a717",
+      "DPDP-2023 \u00a716"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.5290380000034816,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.27",
+      "SEBI-CLOUD-2023 Item P6.5",
+      "SEBI-CLOUD-2023 Item P6.26"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.1357560000024876,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.8",
+      "SEBI-CLOUD-2023 Item P9.16",
+      "SEBI-CLOUD-2023 \u00a74"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.0534989999999596,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.2",
+      "SEBI-CLOUD-2023 Item P6.12",
+      "SEBI-CLOUD-2023 Item P3.3"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.1001570000022127,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.11",
+      "SEBI-CSCRF-2024 Standard GV.SC.S3",
+      "SEBI-CSCRF-2024 Standard PR.AT.S3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.2736400000032972,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 9",
+      "SEBI-CSCRF-2024 Standard PR.DS.S2",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.8165309999970134,
+     "cited": [
+      "DPDP-2023 Schedule item 2",
+      "DPDP-2023 Schedule item 1",
+      "DPDP-2023 \u00a727"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h08",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.118036000000046,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.7",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a75"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid_plan": {
+   "aggregate": {
+    "n_answerable": 6,
+    "n_oos": 2,
+    "recall": 0.8333333333333334,
+    "ctx_precision": 0.75,
+    "mrr": 0.75,
+    "fact_coverage": 0.6666666666666666,
+    "citation_precision": 0.3055555555555555,
+    "citation_recall": 0.8333333333333334,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.5,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.3333333333333333,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.375,
+    "n_answered": 8,
+    "latency_ms": 3.668584625000193
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.329882000003948,
+     "cited": [
+      "DPDP-2023 \u00a716",
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a73"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.027110999995642,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.27",
+      "SEBI-CLOUD-2023 Item P6.5",
+      "SEBI-CLOUD-2023 Item P6.25"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.634804999997243,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.13",
+      "SEBI-CLOUD-2023 Item P9.8",
+      "SEBI-CLOUD-2023 Item P9.2"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.716576000002192,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.5",
+      "SEBI-CLOUD-2023 Item P3.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.9307420000014304,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard GV.SC.S3",
+      "SEBI-CLOUD-2023 Item P7.11",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.5381540000010148,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 9",
+      "SEBI-CSCRF-2024 Standard PR.DS.S2",
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.9343379999993147,
+     "cited": [
+      "DPDP-2023 Schedule item 2",
+      "DPDP-2023 Schedule item 5",
+      "DPDP-2023 Schedule item 7"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "h08",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.2370690000007585,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.7",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a75"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "full": {
+   "aggregate": {
+    "n_answerable": 6,
+    "n_oos": 2,
+    "recall": 0.8333333333333334,
+    "ctx_precision": 0.75,
+    "mrr": 0.75,
+    "fact_coverage": 0.6666666666666666,
+    "citation_precision": 0.3611111111111111,
+    "citation_recall": 0.6666666666666666,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.5,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.3333333333333333,
+     1.0
+    ],
+    "oos_abstain": 1.0,
+    "unsupported_answer_rate": 0.3333333333333333,
+    "n_answered": 6,
+    "latency_ms": 3.9652391249993535
+   },
+   "rows": [
+    {
+     "id": "h01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 5.793424000003711,
+     "cited": [
+      "DPDP-2023 \u00a716",
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a77"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.262511999996832,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.27"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.9450959999989266,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.13",
+      "SEBI-CLOUD-2023 Item P9.8"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.454855999998841,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.5",
+      "DPDP-2023 \u00a728",
+      "SEBI-CLOUD-2023 Item P9.14"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.219703999996938,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard GV.SC.S3",
+      "SEBI-CLOUD-2023 Item P7.11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.7588900000002923,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 10",
+      "SEBI-CSCRF-2024 Standard GV.SC.S5"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "h07",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 2.690839999999639,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "h08",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 2.5965909999996484,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    }
+   ]
+  }
+ },
+ "heldout2": {
+  "naive": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 2,
+    "recall": 0.75,
+    "ctx_precision": 0.53125,
+    "mrr": 0.53125,
+    "fact_coverage": 0.375,
+    "citation_precision": 0.25,
+    "citation_recall": 0.625,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.5,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.125,
+     0.75
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.5,
+    "n_answered": 10,
+    "latency_ms": 2.260698300000641
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.677585999997234,
+     "cited": [
+      "SEBI-CLOUD-2023 \u00a74",
+      "SEBI-CLOUD-2023 Item P9.16",
+      "SEBI-CLOUD-2023 Item P7.11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.6843890000023407,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.9",
+      "SEBI-CLOUD-2023 Item P2.3",
+      "SEBI-CLOUD-2023 Item P2.2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.261322999999038,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard PR.DS.S1",
+      "SEBI-CLOUD-2023 Item P6.26",
+      "SEBI-CLOUD-2023 Item P6.10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1316910000024336,
+     "cited": [
+      "DPDP-2023 \u00a740",
+      "DPDP-2023 \u00a717",
+      "DPDP-2023 \u00a727"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.2237419999981967,
+     "cited": [
+      "DPDP-2023 \u00a713",
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.077575000001275,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11",
+      "SEBI-CSCRF-2024 \u00a713",
+      "SEBI-CSCRF-2024 \u00a712"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.2385590000020272,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P1.2",
+      "SEBI-CLOUD-2023 Item P1.5",
+      "SEBI-CLOUD-2023 \u00a75"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1393620000011992,
+     "cited": [
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a77"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.0326050000036844,
+     "cited": [
+      "SEBI-CSCRF-2024 \u00a71",
+      "SEBI-CLOUD-2023 \u00a73",
+      "SEBI-CSCRF-2024 \u00a716"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.14015099999898,
+     "cited": [
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a737",
+      "DPDP-2023 \u00a717"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "parent_dense": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 2,
+    "recall": 0.75,
+    "ctx_precision": 0.625,
+    "mrr": 0.625,
+    "fact_coverage": 0.5,
+    "citation_precision": 0.3958333333333333,
+    "citation_recall": 0.75,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.375,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.125,
+     0.875
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.4,
+    "n_answered": 10,
+    "latency_ms": 2.490769099999568
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.7628109999966455,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.16",
+      "SEBI-CLOUD-2023 \u00a74",
+      "SEBI-CLOUD-2023 Item P8.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.7876620000029106,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.9",
+      "SEBI-CLOUD-2023 Item P2.3",
+      "SEBI-CLOUD-2023 Item P2.2"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.2282959999984087,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.26",
+      "SEBI-CSCRF-2024 Standard PR.DS.S1",
+      "SEBI-CLOUD-2023 Item P9.16"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.6346900000007167,
+     "cited": [
+      "DPDP-2023 \u00a740",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.538412999999906,
+     "cited": [
+      "DPDP-2023 \u00a713",
+      "DPDP-2023 \u00a714",
+      "DPDP-2023 \u00a76"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.367811999995695,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.2728769999993403,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P1.2",
+      "SEBI-CLOUD-2023 Item P1.5",
+      "SEBI-CLOUD-2023 Item P9.6"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.3184470000039425,
+     "cited": [
+      "DPDP-2023 \u00a711",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a74"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.4099679999984858,
+     "cited": [
+      "DPDP-2023 \u00a728",
+      "SEBI-CSCRF-2024 \u00a716",
+      "SEBI-CLOUD-2023 \u00a73"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.5867149999996286,
+     "cited": [
+      "DPDP-2023 \u00a73",
+      "SEBI-CLOUD-2023 Item P1.10",
+      "DPDP-2023 \u00a717"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 2,
+    "recall": 0.875,
+    "ctx_precision": 0.6666666666666666,
+    "mrr": 0.6666666666666666,
+    "fact_coverage": 0.625,
+    "citation_precision": 0.3333333333333333,
+    "citation_recall": 0.875,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.625,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.25,
+     0.875
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.3,
+    "n_answered": 10,
+    "latency_ms": 3.384926699999369
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.5314089999971543,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.16",
+      "SEBI-CLOUD-2023 \u00a74",
+      "SEBI-CLOUD-2023 Item P8.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.5796129999994264,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.9",
+      "SEBI-CLOUD-2023 Item P2.3",
+      "SEBI-CLOUD-2023 Item P7.13"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.072959000000708,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.26",
+      "SEBI-CSCRF-2024 Standard PR.DS.S1",
+      "SEBI-CLOUD-2023 Item P9.16"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.172834999998543,
+     "cited": [
+      "DPDP-2023 \u00a740",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a717"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.365683999998481,
+     "cited": [
+      "DPDP-2023 \u00a713",
+      "DPDP-2023 \u00a715",
+      "DPDP-2023 \u00a76"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.6863110000027177,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11",
+      "SEBI-CLOUD-2023 Item P6.10",
+      "SEBI-CSCRF-2024 \u00a712"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.033237999996885,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P1.2",
+      "SEBI-CLOUD-2023 Item P1.5",
+      "SEBI-CLOUD-2023 Item P9.6"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.3276929999992433,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a74",
+      "DPDP-2023 \u00a76"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.0941889999986927,
+     "cited": [
+      "SEBI-CLOUD-2023 \u00a73",
+      "SEBI-CSCRF-2024 \u00a716",
+      "DPDP-2023 \u00a728"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.985336000001837,
+     "cited": [
+      "DPDP-2023 \u00a73",
+      "DPDP-2023 \u00a737",
+      "SEBI-CLOUD-2023 Item P1.10"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid_plan": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 2,
+    "recall": 0.875,
+    "ctx_precision": 0.7291666666666666,
+    "mrr": 0.7291666666666666,
+    "fact_coverage": 0.75,
+    "citation_precision": 0.41666666666666663,
+    "citation_recall": 0.875,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.625,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.375,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.3,
+    "n_answered": 10,
+    "latency_ms": 3.437642399999774
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.6088869999986173,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.16",
+      "SEBI-CLOUD-2023 \u00a74",
+      "SEBI-CLOUD-2023 Item P8.3"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.6394080000015094,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.9",
+      "SEBI-CLOUD-2023 Item P2.3",
+      "SEBI-CLOUD-2023 Item P7.13"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.13939999999846,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.26",
+      "SEBI-CSCRF-2024 Standard PR.DS.S1",
+      "SEBI-CLOUD-2023 Item P9.16"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.084333999994527,
+     "cited": [
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a717",
+      "DPDP-2023 \u00a72"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.246111999999357,
+     "cited": [
+      "DPDP-2023 \u00a713",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a715"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.4439790000000414,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.065043000002987,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P1.2",
+      "SEBI-CLOUD-2023 Item P1.5",
+      "SEBI-CLOUD-2023 Item P9.6"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.2024509999999395,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a74",
+      "DPDP-2023 \u00a76"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.956356999999855,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a714"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.9904530000024465,
+     "cited": [
+      "DPDP-2023 \u00a73",
+      "DPDP-2023 \u00a737",
+      "SEBI-CLOUD-2023 Item P1.10"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "full": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 2,
+    "recall": 0.875,
+    "ctx_precision": 0.7291666666666666,
+    "mrr": 0.7291666666666666,
+    "fact_coverage": 0.75,
+    "citation_precision": 0.75,
+    "citation_recall": 0.875,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.625,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.375,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.3,
+    "n_answered": 10,
+    "latency_ms": 4.024583799999704
+   },
+   "rows": [
+    {
+     "id": "t01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.7377169999999182,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.16",
+      "SEBI-CLOUD-2023 \u00a74"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.190598999997519,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.13"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.8830310000008694,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.26",
+      "SEBI-CSCRF-2024 Standard PR.DS.S1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.846374000000651,
+     "cited": [
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.260808000001504,
+     "cited": [
+      "DPDP-2023 \u00a713"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.906416999999607,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.6478539999968973,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P1.2",
+      "SEBI-CLOUD-2023 Item P1.5"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.127443000001563,
+     "cited": [
+      "DPDP-2023 \u00a75"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "t09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 5.573798999996882,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a78"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "t10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 4.071796000001626,
+     "cited": [
+      "DPDP-2023 \u00a73",
+      "DPDP-2023 \u00a737",
+      "DPDP-2023 \u00a717"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  }
+ },
+ "test": {
+  "naive": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 4,
+    "recall": 0.6666666666666666,
+    "ctx_precision": 0.5354166666666667,
+    "mrr": 0.5666666666666667,
+    "fact_coverage": 0.25,
+    "citation_precision": 0.20833333333333331,
+    "citation_recall": 0.47916666666666663,
+    "faithfulness": 0.9166666666666666,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.375,
+     0.9166666666666666
+    ],
+    "fact_coverage_ci": [
+     0.0,
+     0.625
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.5833333333333334,
+    "n_answered": 12,
+    "latency_ms": 2.181118083332952
+   },
+   "rows": [
+    {
+     "id": "b01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.710005000000848,
+     "cited": [
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a740"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.75,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.617619999995213,
+     "cited": [
+      "SEBI-CSCRF-2024 \u00a713",
+      "SEBI-CSCRF-2024 Box Item 11",
+      "SEBI-CSCRF-2024 \u00a712"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1630330000022013,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P4.1",
+      "SEBI-CLOUD-2023 Item P2.1",
+      "SEBI-CLOUD-2023 Item P7.13"
+     ],
+     "recall": 0.3333333333333333,
+     "ctx_precision": 0.3333333333333333,
+     "mrr": 0.3333333333333333,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.3333333333333333,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.01880200000204,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RC.RP.S1",
+      "SEBI-CSCRF-2024 Standard RC.RP.S3",
+      "SEBI-CSCRF-2024 Standard RS.IM.S2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 0.3333333333333333,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.246826999996898,
+     "cited": [
+      "DPDP-2023 \u00a78",
+      "DPDP-2023 \u00a711",
+      "DPDP-2023 \u00a73"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.2,
+     "mrr": 0.2,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.1293480000004195,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 10",
+      "SEBI-CLOUD-2023 Item P1.2",
+      "SEBI-CLOUD-2023 Item P7.11"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.0389229999970837,
+     "cited": [
+      "DPDP-2023 \u00a716",
+      "DPDP-2023 \u00a717",
+      "DPDP-2023 \u00a734"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.9738529999990817,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.29",
+      "SEBI-CSCRF-2024 Standard PR.AA.S3",
+      "SEBI-CLOUD-2023 \u00a71"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 1.9374920000032603,
+     "cited": [
+      "DPDP-2023 \u00a733",
+      "SEBI-CLOUD-2023 Item P7.11",
+      "SEBI-CSCRF-2024 Box Item 9"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.0867170000009594,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P7.11",
+      "DPDP-2023 \u00a728",
+      "SEBI-CLOUD-2023 Item P7.6"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b11",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.1020239999991475,
+     "cited": [
+      "DPDP-2023 \u00a729",
+      "DPDP-2023 \u00a76",
+      "SEBI-CLOUD-2023 Item P6.26"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b12",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.148772999998272,
+     "cited": [
+      "DPDP-2023 \u00a722",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a76"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "parent_dense": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 4,
+    "recall": 0.6666666666666666,
+    "ctx_precision": 0.4375,
+    "mrr": 0.4375,
+    "fact_coverage": 0.25,
+    "citation_precision": 0.16666666666666666,
+    "citation_recall": 0.35416666666666663,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.375,
+     0.9166666666666666
+    ],
+    "fact_coverage_ci": [
+     0.0,
+     0.5
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.6666666666666666,
+    "n_answered": 12,
+    "latency_ms": 2.4892879166662496
+   },
+   "rows": [
+    {
+     "id": "b01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.3233159999994655,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a711"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.5,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.954574999993298,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11",
+      "SEBI-CSCRF-2024 \u00a713",
+      "SEBI-CSCRF-2024 \u00a712"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.6510159999943994,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.11",
+      "SEBI-CLOUD-2023 Item P7.13",
+      "SEBI-CLOUD-2023 Item P4.5"
+     ],
+     "recall": 0.3333333333333333,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.3333333333333333,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.0505189999973084,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RC.RP.S1",
+      "SEBI-CSCRF-2024 Standard RC.RP.S2",
+      "SEBI-CSCRF-2024 Standard RC.RP.S4"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.3897310000045024,
+     "cited": [
+      "DPDP-2023 \u00a717",
+      "DPDP-2023 \u00a74",
+      "DPDP-2023 \u00a716"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.278369999999086,
+     "cited": [
+      "DPDP-2023 \u00a724",
+      "SEBI-CLOUD-2023 Item P1.3",
+      "SEBI-CLOUD-2023 Item P1.5"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.25,
+     "mrr": 0.25,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.6241010000020992,
+     "cited": [
+      "DPDP-2023 \u00a716",
+      "DPDP-2023 \u00a727",
+      "DPDP-2023 \u00a717"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 1.8886020000010717,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.14",
+      "SEBI-CLOUD-2023 Item P6.15",
+      "SEBI-CLOUD-2023 Item P6.16"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.0525770000006105,
+     "cited": [
+      "DPDP-2023 \u00a733",
+      "DPDP-2023 Schedule item 3",
+      "DPDP-2023 Schedule item 5"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.8877579999999625,
+     "cited": [
+      "DPDP-2023 \u00a728",
+      "DPDP-2023 \u00a77",
+      "SEBI-CLOUD-2023 Item P7.11"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b11",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.5333280000019442,
+     "cited": [
+      "DPDP-2023 \u00a729",
+      "DPDP-2023 \u00a740",
+      "DPDP-2023 \u00a730"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b12",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.2375620000012475,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "SEBI-CLOUD-2023 \u00a73",
+      "SEBI-CSCRF-2024 \u00a71"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 4,
+    "recall": 0.7916666666666666,
+    "ctx_precision": 0.5979166666666667,
+    "mrr": 0.5875,
+    "fact_coverage": 0.5,
+    "citation_precision": 0.29166666666666663,
+    "citation_recall": 0.6666666666666666,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.5416666666666666,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.125,
+     0.875
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.5,
+    "n_answered": 12,
+    "latency_ms": 3.31213158333347
+   },
+   "rows": [
+    {
+     "id": "b01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.081649000003296,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5833333333333333,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.4564320000001203,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11",
+      "SEBI-CSCRF-2024 \u00a712",
+      "SEBI-CSCRF-2024 \u00a713"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.2,
+     "mrr": 0.2,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.432085000000029,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.11",
+      "SEBI-CLOUD-2023 Item P7.13",
+      "SEBI-CLOUD-2023 Item P4.5"
+     ],
+     "recall": 0.3333333333333333,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.3333333333333333,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.053407999995983,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RC.RP.S1",
+      "SEBI-CSCRF-2024 Standard RC.RP.S3",
+      "SEBI-CSCRF-2024 Standard RC.RP.S2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.878917000001536,
+     "cited": [
+      "DPDP-2023 \u00a717",
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a74"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.493202000001361,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 10",
+      "SEBI-CLOUD-2023 Item P1.3",
+      "SEBI-CLOUD-2023 Item P1.5"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.1355990000001555,
+     "cited": [
+      "DPDP-2023 \u00a716",
+      "DPDP-2023 \u00a727",
+      "DPDP-2023 \u00a734"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.73643600000284,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.14",
+      "SEBI-CLOUD-2023 Item P6.15",
+      "SEBI-CLOUD-2023 Item P6.16"
+     ],
+     "recall": 0.0,
+     "ctx_precision": 0.0,
+     "mrr": 0.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.720966000001823,
+     "cited": [
+      "DPDP-2023 \u00a733",
+      "DPDP-2023 Schedule item 5",
+      "DPDP-2023 Schedule item 3"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.5260639999954435,
+     "cited": [
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a728",
+      "DPDP-2023 \u00a78"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b11",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.3801259999997058,
+     "cited": [
+      "DPDP-2023 \u00a729",
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a740"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b12",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.850694999999348,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a722",
+      "SEBI-CLOUD-2023 \u00a73"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "hybrid_plan": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 4,
+    "recall": 0.9166666666666666,
+    "ctx_precision": 0.7604166666666666,
+    "mrr": 0.75,
+    "fact_coverage": 0.75,
+    "citation_precision": 0.39583333333333326,
+    "citation_recall": 0.9166666666666666,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.75,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.375,
+     1.0
+    ],
+    "oos_abstain": 0.0,
+    "unsupported_answer_rate": 0.3333333333333333,
+    "n_answered": 12,
+    "latency_ms": 3.426467500000937
+   },
+   "rows": [
+    {
+     "id": "b01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.947948000000423,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a78"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5833333333333333,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.6666666666666666,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.497901999999442,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11",
+      "SEBI-CSCRF-2024 Standard DE.CM.S1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.4849240000056625,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.11",
+      "SEBI-CLOUD-2023 Item P7.13",
+      "SEBI-CLOUD-2023 Item P4.5"
+     ],
+     "recall": 0.3333333333333333,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 0.3333333333333333,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 2.8330560000036087,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RC.RP.S1",
+      "SEBI-CSCRF-2024 Standard RC.RP.S3",
+      "SEBI-CSCRF-2024 Standard RC.RP.S2"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.2642139999955475,
+     "cited": [
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a717"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.436350000001198,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 10",
+      "SEBI-CLOUD-2023 Item P1.3",
+      "SEBI-CLOUD-2023 Item P1.5"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.096670999994444,
+     "cited": [
+      "DPDP-2023 \u00a716",
+      "DPDP-2023 \u00a727",
+      "DPDP-2023 \u00a734"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.448767000001851,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.17",
+      "SEBI-CLOUD-2023 Item P6.19",
+      "SEBI-CLOUD-2023 Item P6.6"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.1166340000048365,
+     "cited": [
+      "DPDP-2023 \u00a733",
+      "DPDP-2023 Schedule item 5",
+      "DPDP-2023 \u00a734"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.594300000003159,
+     "cited": [
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a728",
+      "DPDP-2023 \u00a78"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b11",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.4615730000027156,
+     "cited": [
+      "DPDP-2023 \u00a729",
+      "DPDP-2023 \u00a76",
+      "DPDP-2023 \u00a740"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    },
+    {
+     "id": "b12",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 2.9352709999983517,
+     "cited": [
+      "DPDP-2023 \u00a75",
+      "DPDP-2023 \u00a722",
+      "SEBI-CLOUD-2023 \u00a73"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  },
+  "full": {
+   "aggregate": {
+    "n_answerable": 8,
+    "n_oos": 4,
+    "recall": 0.9166666666666666,
+    "ctx_precision": 0.7604166666666666,
+    "mrr": 0.75,
+    "fact_coverage": 0.75,
+    "citation_precision": 0.5416666666666666,
+    "citation_recall": 0.7916666666666666,
+    "faithfulness": 1.0,
+    "false_refusal": 0.0,
+    "recall_ci": [
+     0.75,
+     1.0
+    ],
+    "fact_coverage_ci": [
+     0.5,
+     1.0
+    ],
+    "oos_abstain": 0.75,
+    "unsupported_answer_rate": 0.2222222222222222,
+    "n_answered": 9,
+    "latency_ms": 3.6822689999995717
+   },
+   "rows": [
+    {
+     "id": "b01",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.371669999997607,
+     "cited": [
+      "DPDP-2023 \u00a75"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5833333333333333,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.0,
+     "citation_recall": 0.0,
+     "unsupported": 1.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b02",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.8460189999973693,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 11",
+      "SEBI-CSCRF-2024 Standard DE.CM.S1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b03",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.044240999999005,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P9.11",
+      "SEBI-CLOUD-2023 Item P7.13"
+     ],
+     "recall": 0.3333333333333333,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 0.0,
+     "citation_precision": 0.5,
+     "citation_recall": 0.3333333333333333,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b04",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.101473000000965,
+     "cited": [
+      "SEBI-CSCRF-2024 Standard RC.RP.S1"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b05",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 5.724290999999937,
+     "cited": [
+      "DPDP-2023 \u00a77",
+      "DPDP-2023 \u00a717"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b06",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.119539999997812,
+     "cited": [
+      "SEBI-CSCRF-2024 Box Item 10"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 1.0,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b07",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 4.064156999998403,
+     "cited": [
+      "DPDP-2023 \u00a716",
+      "DPDP-2023 \u00a727"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 1.0,
+     "mrr": 1.0,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.5,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b08",
+     "cat": "paraphrase",
+     "oos": false,
+     "abstained": false,
+     "latency_ms": 3.8915050000021267,
+     "cited": [
+      "SEBI-CLOUD-2023 Item P6.17",
+      "SEBI-CLOUD-2023 Item P6.19",
+      "SEBI-CLOUD-2023 Item P6.6"
+     ],
+     "recall": 1.0,
+     "ctx_precision": 0.5,
+     "mrr": 0.5,
+     "fact_coverage": 1.0,
+     "citation_precision": 0.3333333333333333,
+     "citation_recall": 1.0,
+     "unsupported": 0.0,
+     "faithfulness": 1.0,
+     "false_refusal": 0.0
+    },
+    {
+     "id": "b09",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 2.9140540000014425,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "b10",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 2.4372650000010765,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "b11",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": true,
+     "latency_ms": 2.4910719999979847,
+     "cited": [],
+     "correct_abstain": 1.0,
+     "unsupported": 0.0
+    },
+    {
+     "id": "b12",
+     "cat": "out_of_scope",
+     "oos": true,
+     "abstained": false,
+     "latency_ms": 3.1819410000011317,
+     "cited": [
+      "DPDP-2023 \u00a722"
+     ],
+     "correct_abstain": 0.0,
+     "unsupported": 1.0
+    }
+   ]
+  }
+ }
+}

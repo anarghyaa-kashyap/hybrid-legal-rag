@@ -1,0 +1,89 @@
+@doc_id: ADP-2024
+@title: Acme Data Protection Policy
+@type: corporate_policy
+@aliases: data protection policy; dp policy; privacy policy; acme data protection policy
+@label: Section
+
+Section 1.1 Purpose
+This Policy sets out how Acme Financial Services Private Limited (the Company) collects, uses, stores and discloses personal data. It gives effect to the Company's obligations as a Data Fiduciary.
+
+Section 1.2 Applicability
+This Policy applies to all employees, contractors and vendors who process personal data of customers, prospects or staff on behalf of the Company. It covers personal data in digital form and personal data collected in non-digital form that is subsequently digitised.
+
+Section 2.1 Definitions
+Personal Data means any data about an individual who is identifiable by or in relation to such data. Data Principal means the individual to whom the personal data relates. A Child means an individual who has not completed the age of eighteen years. Personal Data Breach means any unauthorised processing, or accidental disclosure, loss or destruction of personal data that compromises its confidentiality, integrity or availability.
+
+Section 3.1 Grounds for Processing
+The Company shall process personal data only for a lawful purpose and only with the consent of the Data Principal or for a legitimate use listed in Section 3.2.
+
+Section 3.2 Legitimate Uses
+Consent is not required where processing is necessary to comply with a law, to respond to a medical emergency, or to perform a function under a court order. Processing for employment purposes is also a legitimate use.
+
+Section 4.1 Notice
+Every request for consent shall be preceded by a notice in clear and plain language. The notice shall describe the personal data to be processed, the purpose, how the Data Principal may exercise her rights, and how to complain to the Data Protection Board. The notice shall be available in English and in the Data Principal's preferred language.
+
+Section 5.1 Valid Consent
+Consent shall be free, specific, informed, unconditional and unambiguous, and given by a clear affirmative action. Pre-ticked boxes and bundled consents are not valid.
+
+Section 5.2 Withdrawal of Consent
+A Data Principal may withdraw consent at any time, and withdrawal shall be as easy as giving consent. The Company shall cease processing within 48 hours of receiving a withdrawal request, unless processing is otherwise permitted by law.
+
+Section 5.3 Consent Records
+Consent artefacts, including the timestamp, notice version and channel, shall be retained for seven years from the date of the consent event.
+
+Section 6.1 Children's Data
+Before processing the personal data of a Child, the Company shall obtain the verifiable consent of the parent or lawful guardian of the Child.
+
+Section 6.2 Prohibited Processing for Children
+The Company shall not undertake tracking, behavioural monitoring or targeted advertising directed at Children. The Company shall not undertake any processing likely to cause a detrimental effect on the well-being of a Child.
+
+Section 7.1 Right of Access
+On request, the Company shall give the Data Principal a summary of the personal data being processed and the identities of all entities with whom it has been shared. The response shall be provided within 15 days.
+
+Section 7.2 Correction and Erasure
+The Company shall correct inaccurate or misleading personal data and complete incomplete data on request. The Company shall erase personal data when the Data Principal requests it, unless retention is necessary for the specified purpose or for compliance with law. Requests shall be completed within 10 working days.
+
+Section 7.3 Grievance Redressal
+Every grievance shall be acknowledged within 48 hours and resolved within 30 days. Unresolved grievances shall be escalated to the Data Protection Officer before the Data Principal approaches the Data Protection Board.
+
+Section 7.4 Right to Nominate
+A Data Principal may nominate another individual to exercise her rights in the event of her death or incapacity.
+
+Section 8.1 Retention Principle
+Personal data shall be retained only for as long as necessary to serve the purpose for which it was collected. It shall be erased once that purpose is no longer served.
+
+Section 8.2 Customer Account Data
+Customer account and KYC records shall be retained for five years after the closure of the account or the end of the business relationship, to meet anti-money-laundering obligations. They shall be erased thereafter.
+
+Section 8.3 Marketing Data
+Personal data held solely for marketing shall be erased within 30 days of withdrawal of consent, or after 12 months of customer inactivity, whichever is earlier.
+
+Section 8.4 Backups
+Erased data shall be purged from backup media within 90 days of the erasure.
+
+Section 9.1 Internal Reporting of Breaches
+Any employee who detects or suspects a Personal Data Breach shall report it to the Data Protection Officer within 2 hours of detection, through the incident hotline.
+
+Section 9.2 Notification to the Board
+The Company shall notify the Data Protection Board of India of a Personal Data Breach without delay. A detailed report shall be submitted within 72 hours of the Company becoming aware of the breach.
+
+Section 9.3 Notification to Data Principals
+Each affected Data Principal shall be informed of the breach without delay and in plain language. The intimation shall describe the nature, extent and timing of the breach, its likely consequences, and the mitigation steps taken.
+
+Section 9.4 Breach Register
+A register of all breaches, including those that did not require notification, shall be maintained for six years.
+
+Section 10.1 Cross-Border Transfers
+Personal data may be transferred outside India only to countries not restricted by the Central Government. A transfer impact assessment approved by the Data Protection Officer is required before any transfer.
+
+Section 10.2 Transfer Safeguards
+Contracts for any permitted transfer shall include security safeguards, purpose limitation and audit rights equivalent to those in this Policy.
+
+Section 11.1 Data Protection Officer
+The Board of Directors shall appoint a Data Protection Officer who reports directly to the Managing Director. The Data Protection Officer shall not be dismissed for performing the duties of the role.
+
+Section 11.2 Significant Data Fiduciary Duties
+If the Company is notified as a Significant Data Fiduciary, it shall also appoint an independent data auditor. It shall conduct a Data Protection Impact Assessment and a periodic audit every 12 months.
+
+Section 12.1 Non-Compliance
+Breach of this Policy by an employee may result in disciplinary action, up to and including termination of employment. Criminal conduct shall be referred to law enforcement.

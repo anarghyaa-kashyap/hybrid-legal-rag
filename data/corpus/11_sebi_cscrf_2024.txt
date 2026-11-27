@@ -1,0 +1,504 @@
+@doc_id: SEBI-CSCRF-2024
+@title: SEBI Cybersecurity and Cyber Resilience Framework (CSCRF) circular, 20 August 2024
+@type: regulatory_circular
+@aliases: cscrf; sebi cscrf; cybersecurity and cyber resilience framework; cyber resilience framework; sebi cybersecurity circular; sebi/ho/itd-1/itd_csc_ext/p/cir/2024/113
+@label: Para
+
+Para 1 Circular paragraph 1 @p2
+SEBI had issued Cybersecurity and Cyber resilience framework for Market Infrastructure Institutions (MIIs) in 2015. Subsequently, SEBI had issued other Cybersecurity and Cyber resilience frameworks in line with MIIs circular of 2015 for following REs: 1.1. Stock Broker s and Depository Participants 1.2. Mutual Funds (MFs)/ Asset Management Companies (AMCs) 1.3. KYC Registration Agencies (KRAs) 1.4. Qualified Registrar to an Issue and Share Transfer Agents (QRTAs) 1.5. Portfolio Managers
+
+Para 2 Circular paragraph 2 @p2
+Further, SEBI has also issued various advisories to REs, from time to time, on Cybersecurity best practices.
+
+Para 3 Circular paragraph 3 @p2
+In order to strengthen the cybersecurity measures in Indian securities market, and to ensure adequate cyber resiliency against cybersecurity incidents/ attacks , Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI REs has been formulated in consultation with the stakeholders. The CSCRF aims to provide standards and guidelines for strengthening cyber resilience and maintaining robust cybersecurity of SEBI REs. This framework shall supersede existing SEBI cybersecurity circulars/ guidelines/ advisories/ letters (list of such superseded circulars/ guidelines/ advisories/ letters are given as part of the framework attached as Annexure- 1). Objective:
+
+Para 4 Circular paragraph 4 @p3
+The key objective of CSCRF is to address evolving cyber threats, to align with the industry standards, to encourage efficient audits, and to ensure compliance by SEBI REs. The CSCRF also sets out standards formats for reporting by REs. Approach:
+
+Para 5 Circular paragraph 5 @p3
+The CSCRF is standards based and broadly covers the five cyber resiliency goals adopted from Cyber Crisis Management Plan (CCMP) of Indian Computer Emergency Response Team (CERT-In) for countering Cyber Attacks and Cyber Terrorism including: 5.1. Anticipate 5.2. Withstand 5.3. Contain 5.4. Recover 5.5. Evolve
+
+Para 6 Circular paragraph 6 @p4
+These cyber resiliency goals have been linked with the following cybersecurity functions: 6.1. Governance 6.2. Identify 6.3. Protect 6.4. Detect 6.5. Respond 6.6. Recover
+
+Para 7 Circular paragraph 7 @p4
+CSCRF follows a graded approach and classifies the REs in the following five categories based on their span of operations and certain thresholds like number of clients, trade volume, asset under management, etc.: 7.1. Market Infrastructure Institutions (MIIs) 7.2. Qualified Res 7.3. Mid-size REs 7.4. Small-size Res 7.5. Self-certification REs
+
+Para 8 Circular paragraph 8 @p5
+The framework provides a structured methodology to implement various solutions for cybersecurity and cyber resiliency. In order to facilitate better understanding and ease of compliance, the document is divided into four parts: 8.1. Part I: Objectives and Standards – It contains definitions, framework compliance matrix, audit report timelines, objectives and standards. 8.2. Part II: Guidelines – It contains guidelines which provide recommendations or suggestions on how to achieve a particular outcome or meet certain objectives and implement respective standards. There are certain guidelines, which are mandatory in nature and have been specified accordingly. 8.3. Part III: Compliance Formats – It contains standard formats for the submission of CSCRF compliance reports. 8.4. Part IV: Annexures and References - It contains guidelines to auditors, scenario - based cyber resilience testing, Cyber Capability Index (CCI), functional efficacy of Security Operations Centre (SOC), etc.
+
+Para 9 Circular paragraph 9 @p6
+CSCRF highlights the i mportance of governance and supply chain risk Management and at the same time, it focuses on evolving security guidelines such as data classification and localization, Application Programming Interface (API) security, Security Operations Centre (SOC) and measuring its efficacy, Software Bill of Materials (SBOM), etc.
+
+Para 10 Circular paragraph 10 @p6
+CSCRF aims to ensure that even smaller REs are equipped with adequate cybersecurity measures and achieve resiliency against cybersecurity incidents/ attacks.
+
+Para 11 Circular paragraph 11 @p6
+Cyber Capability Index (CCI) for MIIs and Qualified REs shall help these REs to monitor and assess their progress and cyber re silience on a periodic basis.
+
+Para 12 Circular paragraph 12 @p7
+CSCRF mandates that a ll REs are required to establish appropriate security monitoring mechanism s through Security Operation C entre (SOC). The onboarding of SOC can be done through RE’s own/ group SOC or Market SOC or any other third -party managed SOC for continuous monitoring of security events and timely detection of anomalous activities.
+
+Para 13 Circular paragraph 13 @p7
+As compliance with the cybersecurity guidelines may be onerous for smaller REs due to the lack of k nowledge and expertise in cybersecurity and the cost factor involved in setting up own SOC. Therefore, CSCRF mandates NSE and BSE to set up Market SOC (M-SOC) with the objective of providing cybersecurity solution s to such categories of REs.
+
+Para 14 Circular paragraph 14 @p7
+CSCRF contains provisions with respect to various areas such as requirements of IT services, Software as a Service (SaaS) solutions , hosted services, classification of data, audit for software solutions/ applications/ products used by REs, etc.
+
+Para 15 Circular paragraph 15 @p8
+In order to simplify and streamline the reporting of compliance, structured formats for reports and submissions have been provided in the CSCRF. Applicability:
+
+Para 16 The framework shall be applicable to the following REs @p8
+The framework shall be applicable to the following REs: 16.1. Alternative Investment Funds (AIFs) 16.2. Bankers to an Issue (BTI) and Self-Certified Syndicate Banks (SCSBs) 16.3. Clearing Corporations 16.4. Collective Investment Schemes (CIS) 16.5. Credit Rating Agencies (CRAs) 16.6. Custodians 16.7. Debenture Trustees (DTs) 16.8. Depositories 16.9. Designated Depository Participants (DDPs) 16.10. Depository Participants through Depositories 16.11. Investment Advisors (IAs)/ Research Analysts (RAs) 16.12. KYC Registration Agencies (KRAs) 16.13. Merchant Bankers (MBs) 16.14. Mutual Funds (MFs)/ Asset Management Companies (AMCs) 16.15. Portfolio Managers 16.16. Registrar to an Issue and Share Transfer Agents (RTAs) 16.17. Stock Brokers through Exchanges 16.18. Stock Exchanges 16.19. Venture Capital Funds (VCFs) Implementation Period:
+
+Para 17 Circular paragraph 17 @p9
+Since new standards and controls have been added in CSCRF, a glide - path for adoption of CSCRF provisions has been provided as under: 17.1. For six categories of REs where cybersecurity and cyber resilience circular already exists – by January 01, 2025. 17.2. For other REs where CSCRF is being issued for the first time – by April 01, 2025.
+
+Para 18 Circular paragraph 18 @p9
+REs shall put in place appropriate systems and procedures to ensure compliance with the provisions ( i.e., applicable standards and guidelines) of CSCRF, and conduct cyber audit as per CSCRF after the above-mentioned timelines. Cyber audit reports along with other required documents shall be submitted as per timelines provided in the CSCRF.
+
+Para 19 Circular paragraph 19 @p10
+The reporting of compliance with respect to CSCRF shall be done to the authority as per the existing mechanism of reporting for cybersecurity audit.
+
+Para 20 Circular paragraph 20 @p10
+The detailed framework is enclosed at Annexure-1 of this circular.
+
+Para 21 Circular paragraph 21 @p10
+This circular is being issued in exercise of powers conferred under Section 11 (1) of the Securities and Exchange of India Act, 1992, to protect the interests of investors in securities and to promote the development of, and to regulate the securities market.
+
+Para 22 Circular paragraph 22 @p10
+The circular is issued with the approval of Competent Authority.
+
+Para 23 Circular paragraph 23 @p10
+This circular is available on SEBI website at www.sebi.gov.in under the category “Legal” and drop “Circulars”. ईमेल / Email: shwetas@sebi.gov.in
+
+Objective GV.OC.O Organizational Context @p53
+The essential concomitants surrounding the REs’ cybersecurity risk management decisions are understood. This includes mission, stakeholder expectations, dependencies, and legal, regulatory, and contractual requirements.
+
+Standard GV.OC.S1 Organizational Context @p53
+Critical objectives, capabilities, and services that external stakeholders depend on or expect from the RE s shall be understood and communicated.
+
+Standard GV.OC.S2 Organizational Context @p53
+Legal and regulatory requirements regarding cybersecurity, including data protection and data privacy, shall be understood and managed.
+
+Standard GV.OC.S3 Organizational Context @p53
+REs shall understand and communicate the outcomes, capabilities, and services dependency on external resources such as third-party service providers.
+
+Objective GV.RR.O Roles, Responsibilities and Authorities @p54
+Cybersecurity roles, responsibilities, and authorities to foster accountability, performance assessment, and continuous improve ment are established and communicated.
+
+Standard GV.RR.S1 Roles, Responsibilities and Authorities @p54
+The responsibility and accountability for cybersecurity risk lies with the REs’ leadership and the leadership is responsible for nurturing a culture that is risk-aware, cybersecurity conscious, and continually improving.
+
+Standard GV.RR.S2 Roles, Responsibilities and Authorities @p54
+Cybersecurity risk management roles, responsibilities, and authorities shall be developed, communicated, understood, and enforced.
+
+Standard GV.RR.S3 Roles, Responsibilities and Authorities @p54
+A CISO/ Designated Officer shall be appointed and report to designated authority in the organization.
+
+Standard GV.RR.S4 Roles, Responsibilities and Authorities @p54
+Budgetary planning process shall be aligned with information security and privacy management objectives and processes. Adequate resources shall be allocated and aligned with cybersecurity risk strategy, roles and responsibilities, and policies.
+
+Standard GV.RR.S5 Roles, Responsibilities and Authorities @p54
+Employees and third-party service providers shall be allowed access to REs’ information systems once they have signed a confidentiality and integrity agreement.
+
+Standard GV.RR.S6 Roles, Responsibilities and Authorities @p54
+Cybersecurity shall be included in human resources training programs.
+
+Objective GV.PO.O Policy @p54
+Organizational cybersecurity policy is established, communicated, and enforced.
+
+Standard GV.PO.S1 Policy @p54
+A comprehensive cybersecurity and cyber resilience policy shall be documented and implemented after receiving approval from Board/ Partners/ Proprietor. The cybersecurity and cyber resilience policy shall include industry best practices , and encompass standards and guidelines mentioned in this framework.
+
+Standard GV.PO.S2 Policy @p54
+The cybersecurity and cyber resilience policy shall be reviewed periodically by the REs.
+
+Standard GV.PO.S3 Policy @p54
+A policy for managing cybersecurity risks shall be established based on organizational context, cybersecurity strategy, and priorities and the same shall be communicated and enforced.
+
+Standard GV.PO.S4 Policy @p54
+The above-mentioned policy for managing cybersecurity risks shall be reviewed, updated, communicated , and enforced to reflect changes in requirements, threats, and technologies.
+
+Standard GV.PO.S5 Policy @p54
+Clear definition of ownership, custodian of every asset and a proper chain of command for receiving approvals shall be established and followed.
+
+Objective GV.OV.O Oversight @p55
+Results of organization -wide cybersecurity risk management activities, performance, and outcomes are used to inform, improve, and adjust the risk management strategy.
+
+Standard GV.OV.S1 Oversight @p55
+Cybersecurity risk management strategy outcomes shall be reviewed to inform and adjust strategy and directions.
+
+Standard GV.OV.S2 Oversight @p55
+The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks.
+
+Standard GV.OV.S3 Oversight @p55
+Organizational cybersecurity risk management performance is evaluated and reviewed for adjustment needed.
+
+Standard GV.OV.S4 Oversight @p55
+Organizations to assess their cyber resilience posture using CCI on a periodic basis.
+
+Box Item 4 Cyber Capability Index @p55
+Under the guidance of SEBI’s High Powered Steering Committing on Cybersecurity (HPSC- CS), SEBI has developed a Cyber Capability Index (CCI) for the securities market. The above -mentioned CCI is calculated on the basis of 23 parameters with different weightages. Based on the value of the index, the cybersecurity maturity level of the REs shall be determined as follows: Table 24: Rating categories of REs based on CCI SN. Rating Index Score Rating 1 Exceptional Cybersecurity Maturity 100-91 2 Optimal Cybersecurity Maturity 90-81 3 Manageable Cybersecurity Maturity 80-71 4 Developing Cybersecurity Maturity 70-61 5 Bare Minimum Cybersecurity Maturity 60-51 6 Fail < =50 (RE has scored below the cut -off in at least one domain/ sub-domain) REs shall strive to build an automated tool and suitable dashboards (preferably integrated with log aggregator) for submitting CCI compliance.
+
+Objective GV.RM.O Risk Management @p55
+The RE’s priorities, constraints, risk tolerance and risk appetite statements, assumptions and constraints are established, communicated, and used to support operational risk decisions.
+
+Standard GV.RM.S1 Risk Management @p55
+REs shall prepare a cyber risk management framework to identify, assess, mitigate and monitor risks and define security processes and procedures to address them. Cyber risk management objectives shall be agreed to by the REs’ stakeholders.
+
+Standard GV.RM.S2 Risk Management @p56
+Cybersecurity risk management activities and outcomes shall be included in risk management processes of the REs.
+
+Standard GV.RM.S3 Risk Management @p56
+Different scenarios and their respective responses shall be documented and tested on a periodic basis to check the risk management plan of the REs.
+
+Standard GV.RM.S4 Risk Management @p56
+Risk tolerance and risk appetite statements shall be established, communicated, and maintained. REs shall determine and clearly express their risk tolerance and risk acceptance. The risk tolerance of the REs shall be informed by their role in critical infrastructure and/ or sector specific risk analysis. REs shall maintain a risk register which shall be periodically reviewed by their IT Committee for REs.
+
+Box Item 5 Cyber risk management @p56
+Cyber risk management enables an organization to identify, prioritize, manage and monitor risks to their IT/ information systems and infrastructure. Cyber risk management is a continuous and iterative process that necessitates continuous improvement and assessment of security controls by incorporating emerging new information and resp onding to latest threat landscape. Cyber risk management includes: 1. Identify: Determine the threats that might affect and compromise an organization’s cybersecurity. This also includes identifying cybersecurity vulnerabilities and the threats that might exploit them. 2. Analyze: Risk should be assessed with a measure of the likelihood of occurrence of a vulnerability and expected harmful impact that might result from the consequences of exploitation of the vulnerability. 3. Evaluate: Each risk should be evaluated against the threshold of acceptable risk. 4. Prioritize: High risk observations should be mitigated on priority. 5. Respond: Response to risks should be consistent with organization’s Incident Response and Management Plan. Organization s may choose to treat, tol erate, terminate, transfer the risk based on their risk appetite. 6. Monitor: As cyber risk management is not a one -time activity but a continual process, organizations should monitor risks to ensure that they are below their pre -determined level of acceptable risk.
+
+Objective GV.SC.O Cybersecurity Supply Chain Risk Management @p56
+The RE’s priorities, constraints, risk tolerance, and assumptions are established and used to support decisions associated with managing supply chain risks. The RE has established and implemented the processes to identify, assess and manage supply chain risks.
+
+Standard GV.SC.S1 Cybersecurity Supply Chain Risk Management @p56
+Cybersecurity supply chain risk management strategy/ process shall be identified, established, assessed, managed, and agreed to by organizational stakeholders.
+
+Standard GV.SC.S2 Cybersecurity Supply Chain Risk Management @p56
+Suppliers and third -party service providers of information systems, components, and services shall be identified, prioritized, and assessed using a cyber-supply chain risk assessment process.
+
+Standard GV.SC.S3 Cybersecurity Supply Chain Risk Management @p57
+Contracts with suppliers and third -party service providers shall include appropriate measures to meet the objectives of the RE’s cybersecurity program and cybersecurity supply chain risk management plan (including manpower adequacy in cybersecurity domain).
+
+Standard GV.SC.S4 Cybersecurity Supply Chain Risk Management @p57
+REs shall monitor, review and ensure compliance of third-party service providers performing critical activities for their respective organization on a periodic basis.
+
+Standard GV.SC.S5 Cybersecurity Supply Chain Risk Management @p57
+SBOM shall be obtained for all new software procurements of core and critical activities and kept updated with every upgrade or change. In case the SBOM cannot be obtained for the legacy or proprietary systems, the Board/ Partners/ Proprietor of the organization shall approve the same with proper limitation, rationale, and risk management approach.
+
+Standard GV.SC.S6 Cybersecurity Supply Chain Risk Management @p57
+Response and recovery planning, and testing shall be conducted along with third-party service providers.
+
+Standard GV.SC.S7 Cybersecurity Supply Chain Risk Management @p57
+Concentration risk on outsourced agencies shall be assessed and reviewed to achieve operational resiliency.
+
+Standard GV.SC.S8 Cybersecurity Supply Chain Risk Management @p57
+Third-party service providers shall also be mandated to follow similar standards of information security.
+
+Box Item 6 Software Bill of Materials (SBOM) @p57
+Recent security breaches at third-party vendors like Apache (Log4j), Solarwinds, etc. have led to the introduction of Software Bill of Materials ( SBOM) that enables an organization to identify possible vulnerabilities in the applications/ software solutions. With introduction of SBOM, the following benefits are envisaged for REs: 1. Transparency: REs will become more aware of components, versions, licenses, cryptographic hashes, etc. that they are usin g in their software applications. This will make the REs well-informed to make better security decisions. 2. Tracking vulnerabilities: REs will be able to track vulnerability status for each of the components as and when an update is made or a component is added/ deleted. 3. Mitigate supply chain risks: REs will be able to prevent and mitigate supply chain risks arising due to open-source or third-party dependencies (e.g. libraries, repositories, etc.) in software components. 4. Audit: REs will have the confidence that only authorized third-party dependencies have been used in their software applications and the same can be audited as and when required.
+
+Objective ID.AM.O Asset Management @p58
+The data, personnel, devices, systems, and facilities that enable the RE to achieve its business purposes are identified and managed consistently in accordance with their relative importance to organizational objectives and the RE’s risk strategy.
+
+Standard ID.AM.S1 Asset Management @p58
+Physical devices, digital assets ( such as URLs, domain names , applications, APIs, etc.), shared resources (including cloud assets) and other interfacing systems within the organization are inventoried in a time bound manner.
+
+Standard ID.AM.S2 Asset Management @p58
+Organizational communication, data flows and encryption methods shall be mapped and inventoried with respect to all IT systems and network resources.
+
+Standard ID.AM.S3 Asset Management @p58
+REs shall ensure that no shadow IT assets are present in the organization.
+
+Standard ID.AM.S4 Asset Management @p58
+Board/ Partners/ Proprietor shall approve the list of critical systems.
+
+Standard ID.AM.S5 Asset Management @p58
+Inventories of data , and corresponding metadata for designated data types are maintained.
+
+Standard ID.AM.S6 Asset Management @p59
+All inventoried IT assets and data are managed throughout their lifecycles.
+
+Objective ID.RA.O Risk Assessment @p59
+The cybersecurity risk to the organization, assets, and individuals is assessed and understood by the RE.
+
+Standard ID.RA.S1 Risk Assessment @p59
+Asset vulnerabilities shall be identified, validated and documented. Risk factors shall be assessed and managed for all IT assets of the REs.
+
+Standard ID.RA.S2 Risk Assessment @p59
+Risk assessment (including post -quantum risks 18) of REs’ IT environment shall be done on a periodic basis.
+
+Standard ID.RA.S3 Risk Assessment @p59
+REs shall receive CTI from reliable/ trusted information forums and sources. REs shall be on -boarded to CERT-In Intelligence platform to receive the advisories for necessary action and implementation. Advisories issued by CERT -In/ CSIRT-Fin shall be implemented in a timely manner19.
+
+Standard ID.RA.S4 Risk Assessment @p59
+Threats, vulnerabilities, their likelihoods, and impacts shall be used to understand inherent risk and develop risk response prioritization . Vulnerabilities and cyber threats, especially related to access and authentication, along with their likelihood and potential business impacts, shall be identified and documented.
+
+Standard ID.RA.S5 Risk Assessment @p59
+Risk responses shall be chosen, prior itized, planned, tracked, and communicated.
+
+Box Item 7 Cybersecurity and Quantum Computing @p59
+Quantum Computers can efficiently break the asymmetric cryptographic systems which may jeopardize the security of transactions and expose sensitive data. Further, the symmetric cryptography may also require larger key sizes to remain secure. In view of the above , this may potentially be a major cybersecurity risk in the coming decade for the financial sector and for the REs. To mitigate these risks, REs shall focus on the following indicative measures: 1. REs shall maintain an inventory of cryptographic assets, prioritizing critical assets for Post Quantum Cryptography ( PQC) migration, and assess their IT infrastructure capabilities. 2. REs shall develop strategies for the protection of assets which can and cannot be migrated to PQC. 3. REs shall upgrade employees’ skills, periodically revise policies and conduct proof-of-concept trials in order to prepare themselves for cybersecurity challenges arising from quantum computing. 4. REs shall explore the feasibility to adopt PQC and technologies like Quantum Key Distribution (QKD). 18 Quantum computing is a rapidly emerging technology that exploits quantum mechanics’ laws to solve complex problems. Post-quantum cryptography solutions can avert post -quantum risks and provide protection against quantum attacks. 19 Within 24 hours of receiving or as indicated by SEBI. 5. REs shall monitor ongoing quantum computing developments for cybersecurity threats, and ensure that senior management and relevant third- party service providers are aware of the possible risks associated with this technology. 6. REs shall enhance their crypto -agility to ensure a seamless transition to quantum-resistant solutions without disrupting their current IT systems.
+
+Objective PR.AA.O Identity Management, Authentication, and Access Control @p61
+Access to physical and logical assets and associated facilities is limited to authorized users, processes and devices, and is managed commensurate with the assessed risk of unauthorized access.
+
+Standard PR.AA.S1 Identity Management, Authentication, and Access Control @p61
+Identities and credentials are issued, managed, verified, revoked, and audited for authorized devices, users and processes.
+
+Standard PR.AA.S2 Identity Management, Authentication, and Access Control @p61
+Network integrity is protected ( through measures such as network segregation, network segmentation, etc.).
+
+Standard PR.AA.S3 Identity Management, Authentication, and Access Control @p61
+While granting access permissions and authorizations to resources (both on premise and cloud) of the organization, Principle of Least Privilege shall be followed along with segregation of duties.
+
+Standard PR.AA.S4 Identity Management, Authentication, and Access Control @p61
+REs shall follow Zero Trust Model to allow individuals, devices, and resources to access organization’s resources.
+
+Standard PR.AA.S5 Identity Management, Authentication, and Access Control @p61
+Access rights shall be reviewed and documented on a periodic basis. Maker-Checker framework shall be implemented for granting, revoking, and modifying user rights in applications, databases, etc.
+
+Standard PR.AA.S6 Identity Management, Authentication, and Access Control @p61
+A comprehensive authentication policy shall be documented and implemented. Identities shall be proofed and bound to credentials and asserted in interactions. Users, devices, and other assets are authenticated (single-factor or multifactor) commensurate with the risk of the transaction (e.g., individuals’ security and privacy risks and other organizational risks).
+
+Standard PR.AA.S7 Identity Management, Authentication, and Access Control @p62
+All critical systems shall have MFA implemented for all users accessing from untrusted network to trusted network.
+
+Standard PR.AA.S8 Identity Management, Authentication, and Access Control @p62
+A comprehensive log management policy shall be documented and implemented.
+
+Standard PR.AA.S9 Identity Management, Authentication, and Access Control @p62
+User logs shall be uniquely identified and stored for a specified period.
+
+Standard PR.AA.S10 Identity Management, Authentication, and Access Control @p62
+Physical access to assets is managed, monitored, and protected. Physical access to the critical systems shall be monitored and recorded on a continuous basis. Individuals shall be screened before granting access to RE’s organizational information and information systems.
+
+Standard PR.AA.S11 Identity Management, Authentication, and Access Control @p62
+Privileged users’ activities shall be reviewed periodically. Access restriction shall be there for employees as well as third-party service providers. If it is required to grant access , it shall be for the limited time - period, on need -to-know basis and shall be subject to stringent supervision and monitoring.
+
+Standard PR.AA.S12 Identity Management, Authentication, and Access Control @p62
+Remote access to assets shall be strictly tracked and administered.
+
+Standard PR.AA.S13 Identity Management, Authentication, and Access Control @p62
+A comprehensive d ata-disposal and data -retention policy shall be documented and implemented.
+
+Standard PR.AA.S14 Identity Management, Authentication, and Access Control @p62
+Comprehensive SOPs shall be documented for handling storage media devices and their disposal.
+
+Standard PR.AA.S15 Identity Management, Authentication, and Access Control @p62
+Access control for using systems such as endpoint devices, network s, APIs, removable media, laptops, mobiles, etc. shall be defined and implemented.
+
+Standard PR.AA.S16 Identity Management, Authentication, and Access Control @p62
+Mobile applications shall be properly vetted against security requirements, and thoroughly tested before deployment.
+
+Standard PR.AA.S17 Identity Management, Authentication, and Access Control @p62
+API security with proper authentication and authorization mechanisms shall be defined and implemented.
+
+Box Item 8 Application Programming Interface (API) security @p62
+Application Programming Interface: A system access point or library function that has a well-defined syntax and is accessible from application programs or user code to provide well-defined functionality. Application Programming Interface (API) is an interface that allows software applications to interact and communicate with each other using a set of definitions and protocols. Since APIs have become key component of modern software application development, the practice of preventing or mitigating attacks on APIs has also become critical. API security refers to processe s and solutions to mitigate vulnerabilities and risks in APIs. OWASP has released API Top 10 security threats after a sharp increase in API-related security threats. API security guidelines broadly include the following categories: 1. API Discovery: Knowing how many APIs are being exposed and what APIs are being used are critical steps in securing APIs. 2. Access Management: Enforcing strong authentication and authorization mechanisms enable secure verification of end-user client identity as well as limits the in formation access/ transfer to users/ systems. Implementing robust and reliable access management measures discourages use of open APIs , which increase the exposure and vulnerability of the data to potential breaches, fraud or misuse. 3. Rate Limiting: Rate limiting and throttling protects bandwidth of the systems by enforcing a limit on how often an API is called and also prevents API abuse. 4. Secure API development: Incorporating secure -by-design strategy safeguards APIs and prevents misconfigurations and flaws. 5. Zero-trust approach: With zero-trust approach, API security assumes no implicit trust for any entity. Further, it also mitigates potential OWASP Top 10 API security risks.
+
+Objective PR.AT.O Awareness and Training @p63
+The RE’s personnel and partners are provided cybersecurity awareness education, and are trained to perform their cybersecurity related duties and responsibilities consistent with related policies, procedures, and agreements.
+
+Standard PR.AT.S1 Awareness and Training @p63
+Mandatory programs for building awareness of cybersecurity, cyber resilience, and system hygiene among employees shall be established. Such program s shall be conducted on a periodic basis , and shall be updated as per emergence of new threats, state-of-the-art technologies and industry trends.
+
+Standard PR.AT.S2 Awareness and Training @p63
+REs shall ensure that p rivileged users understand their roles and responsibilities.
+
+Standard PR.AT.S3 Awareness and Training @p63
+REs shall ensure that third-party stakeholders (e.g., suppliers, customers/ investors, partners) understand their roles and responsibilities.
+
+Standard PR.AT.S4 Awareness and Training @p63
+REs shall ensure that senior executives/ Board members understand their roles and responsibilities. Further, a dedicated program on cybersecurity, cyber resilience, and system hygiene shall be made for Board members.
+
+Standard PR.AT.S5 Awareness and Training @p63
+REs shall ensure that physical and information security personnel understand their roles and responsibilities.
+
+Objective PR.DS.O Data Security @p63
+Information and records (data) are managed consistent with the organization’s risk strategy to protect the Confidentiality, Integrity, and Availability of information.
+
+Standard PR.DS.S1 Data Security @p63
+Data-at-rest and Data -in-transit shall be protected. Strong data protection measures ( for both at-rest and in -transit data), with industry standard encryption algorithms , shall be put in place by all REs. Along with data-at-rest and data-in-transit, MIIs shall also explore solutions for encrypting data while it is being used/ processed.
+
+Standard PR.DS.S2 Data Security @p63
+REs shall classify their data into Regulatory Data and IT and Cybersecurity Data as defined in this framework. REs shall keep the Regulatory Data and IT and Cybersecurity Data available and easily accessible in legible and usable form, within the legal boundaries of India.
+
+Standard PR.DS.S3 Data Security @p64
+Adequate capacity to ensure Availability of data shall be maintained.
+
+Standard PR.DS.S4 Data Security @p64
+Measures against data leak s shall be implemented. Appropriate tools shall be put in place to prevent any data leakage.
+
+Standard PR.DS.S5 Data Security @p64
+The development and testing environment(s) shall be separated from the production environment. For the development of critical software/ applications development , there shall be atleast one non -production environment to perform rigorous testing before deploying them to the production environment.
+
+Standard PR.DS.S6 Data Security @p64
+MIIs shall put in place integrity mechanisms to verify software, firmware, and information integrity of its critical systems and other systems connected to its critical systems.
+
+Box Item 9 Data Classification @p64
+To ensure the smooth functioning of the securities market as well as sovereign control over data, SEBI has given high priority to security controls on the various kinds of data generated, managed, or processed by the REs. Taking this into consideration, CSCRF mandates REs to set up robust security controls for such data. The data classification given below is technology agnostic, which will lead to a more enabled and strengthened environment for SEBI and REs. CSCRF has defined the following categories of data: 1. Regulatory Data: Regulatory Data includes the following (but not limited to): a. Data related to core and critical activities of the RE, as well as any supporting/ ancillary data impacting core and critical activities b. Data with respect to communication between investors and REs through applications (eg. chat communication, messages, emails etc.). c. Data that is required by the laws/ regulations/ circulars, etc. issued by SEBI and Govt. of India from time to time. d. Data that is deemed necessary or sensitive by the RE/ SEBI/ central or state government. e. The Regulatory Data shall be stored in an easily accessible, legible and usable form, within the legal boundaries of India. However, for the investors whose country of incorporation is outside India, the REs shall keep the original data, available and easily accessible in legible and usable form, within the legal boundaries of India. Further, if the copy retained within India is not in readable format, the REs must maintain an a pplication/system to read/ analyse the retained data. 2. IT and Cybersecurity Data: IT and Cybersecurity Data includes the following data (but not limited to): a. Logs and metadata related to IT systems and their operations. However, such data should not contain the following: i. Any Regulatory Data, and ii. Sensitive data such as internal network architecture, vulnerability details, details of admin/ privileged users of REs, password hashes, system configuration, etc. b. Further, it should not be ordinarily possible to ge nerate regulatory Data from IT and Cybersecurity Data.
+
+Box Item 10 Data Localization @p64
+SEBI functions to safeguard the interests of investors and promote the development of the securities market. This includes protecting the REs from all such risks which arise due to threats like single -point of failure, concentration risk, etc. While performing business activities, REs utili se services from third -party service providers. These services include necessary software solutions hosted at the service providers’ own and/ or third-party infrastructure. This could lead to business functions becoming more and more dependent on the service providers. The hosted services/ software-as-a-service (SaaS )/ Cloud Service Providers (CSPs) usually store the data (business data, personal data etc.) where the processing of the data occurs. This results into data residing at the service provider s’ own and/ or third- party infrastructure. While REs do not have a direct control on where their data is stored by the service providers, it is important to note that the REs’ data may be stored on servers outside the legal boundaries of India. If the REs’ data resides outside the legal boundaries of India, SEBI and its REs may not have sovereign control on it which may cause governance issues and put limitations on the compliance of various laws related to data protection and cybersecurity in the country. In order to protect interests of investors, and SEBI REs and their businesses, SEBI has envisaged data localization. Data localization means that all the data generated (including creation and storage) within the legal boundaries of India remain s within the legal boundaries of India. Data localization ensures data sovereignty and data residency together. It will also lead to better governance and oversight. SEBI REs shall ensure that processing and storage of data is done within legal boundaries of India. CSCRF has mandated REs to keep the original Regulatory Data available and easily accessible in legible and usable form, within the legal boundaries of India. However, for the investors whose country of incorporation is outside India, the REs shall keep the original Regulatory Data, available and easily accessible in legible and usable form, within the legal boundaries of India. Further, if the Regulatory Data retained within India is not in readable form, the REs must maintain an application/ system to read/ analyse the retained data. However, the IT and Cybersecurity Data which is to be sent to/ consumed by global/ international SOC of the REs, and SaaS based cybersecurity solutions , has been exempted from being maintained within the legal boundaries of India. For the above-mentioned SaaS based cybersecurity solutions and SOC offerings utilized by the RE s (where the data is not processe d/ stored within the legal boundaries of India), the IT and Cybersecurity Data sent to such solutions shall be classified, assessed and periodically reviewed (at least once in a year) by the respective IT Committee for REs or equivalent body of the RE . Additionally, such IT and Cybersecurity Data shall be approved by the Board/ Partners/ Proprietor annually.
+
+Objective PR.IP.O Information Protection Processes and Procedures @p65
+Security policies (that address purpose, scope, roles, responsibilities, management commitment, and coordination among organizational entities), processes, and procedures are maintained and used to manage protection of information systems and assets. ii. PR.IP: standard: 1. A baseline configuration of IT systems shall be created and maintained incorporating security principles (e.g. concept of least functionality). 2. A System Development Life Cycle to manage systems shall be implemented. 3. REs shall put in place processes for configuration change control as well as change management. 4. REs shall thoroughly scan Critical software/ applications to ensure that no malicious code is present. 5. If the source code of software/ application is not owned by the RE s, then in such a case, the RE s shall obtain an undertaking/ certificate from the third -party service provider s stating that their software/ application is free of known vulnerabilities, malwares, malicious/ fraudulent code and any covert channels. 6. Testing/ certification of software/ applications shall broadly address the objectives such as product/ version/ module(s) functions only in a manner that it is intended to do, it is developed as per the best secure design/ coding practices and standards, it addresses known flaws/ threats due to insecure coding, etc. 7. REs shall document b ackup and recovery pl an of data to ensure that there is no data loss. 8. REs shall implement, test, and maintain data b ackups. Further, drills for restoration of backup data shall be conducted on a periodic basis. 9. Policies and regulations regarding the physical operating environment for REs’ assets shall be defined and adhered to. 10. Effectiveness of protective technologies shall be measured on a regular basis in line with the SLAs. 11. Response plans ( incident response and business continuity) and recovery plans (incident recovery and disaster recovery) shall be put in place and regularly tested and updated. 12. A vulnerability management plan shall be developed and implemented. 13. For applicable cloud instances of REs, SEBI circular ‘ Framework for Adoption of Cloud Services by SEBI Regulated Entities (REs)’ shall be complied with. 14. Only CERT -In empanelled IS auditing organizations shall be onboarded for external audit (including cyber audit) of REs to audit the implementation of standards and mandatory guidelines (as applicable) mentioned in this framework. 15. All software services in the form of SaaS/ Hosted services, COTS, customized COTS, in-house developed software, etc. shall be certified for application security and functional audit. COTS products empanelled by stock exchanges/ depositories shall be certified for application security testing, and functional audit by STQC at the time of empanelment. 16. MIIs and Qualified REs shall obtain ISO 27001 certification. 17. MIIs and Qualified REs shall follow globally recognized standards such as CIS Critical Security Controls to enhance their cyber resilience.
+
+Objective PR.MA.O Maintenance @p66
+Maintenance and repairs of organizational control and information system components are performed consistent with policies and procedures.
+
+Standard PR.MA.S1 Maintenance @p67
+Maintenance and repair of REs’ assets shall be performed and logged, with approved and controlled tools.
+
+Standard PR.MA.S2 Maintenance @p67
+Remote maintenance of REs’ assets shall be approved, logged, and performed in a manner that prevents unauthorized access.
+
+Standard PR.MA.S3 Maintenance @p67
+Patches shall be identified and cat egorized based on their severity. Critical patches shall be implemented at the earliest. Patches shall be tested in non-production environment before applying to DC and DR.
+
+Objective DE.CM.O Security Continuous Monitoring @p68
+The REs’ information systems and assets are monitored to identify cybersecurity events and verify the effectiveness of protective measures.
+
+Standard DE.CM.S1 Security Continuous Monitoring @p68
+The SOC shall cover (including but not limited to) network, endpoints, physical environment, person nel activities, m alicious code, unauthorized mobile code, activities of third -party service providers, monitoring of unauthorized person nel, devices , connections and software, etc. Security Operations Centre (SOC) 20 shall be up and running 24×7×365 to monitor, prevent, predict, detect, investigate, and respond to cyber threats.
+
+Standard DE.CM.S2 Security Continuous Monitoring @p68
+Appropriate continuous security monitoring mechanisms shall be established in SOC for the timely detection of anomalous or malicious activities. 20 SEBI through its circular CIR/MRD/CSC/148/2018 dated December 07, 2018 has mandated all stock exchanges, Clearing Corporations, and Depositories (except Commodities Derivatives Exchanges and their Clearing Corporation) to have a CyberSecurity Operation s Centre (C -SOC) that would be 24×7×365 set-up manned by dedicated security analysts to identify, respond, recover, and protect from cybersecurity incidents.
+
+Standard DE.CM.S3 Security Continuous Monitoring @p69
+All anomalies and alerts generated shall be properly monitored and investigated within stipulated time.
+
+Standard DE.CM.S4 Security Continuous Monitoring @p69
+Capacity utilization shall be monitored for all the critical systems in the organization.
+
+Standard DE.CM.S5 Security Continuous Monitoring @p69
+Cybersecurity audit, configuration audit, implementation audit, change management audit, and VAPT shall be conducted to detect vulnerabilities in IT environment.
+
+Box Item 11 Security Operations Centre (SOC) and Market SOC @p69
+The key functions performed by SOC are as follows: 1. Continuous monitoring: To monitor the end-points and network round the clock to immediately notify of abnormal or suspicious behavior. 2. Log management: To collect, maintain, and review logs of all end -points and network activities. Further, SOC aggregates and correlates data from various applications, firewalls, OS and endpoints to establish a baseline for normal behavior. 3. Threat response: To act as a first responder during a cybersecurity incident. Captive SOC is responsible to perform actions like isola ting endpoints and limiting the damage with as little disruption of the business as possible. For all forms of managed SOC, the service provider shall alert the RE and guide them in incident management. 4. Alert Management: To monitor alerts issued by divers e tools and closely inspect each one of them in order to discard false positives (if any), and determine the potential impact of threats. 5. Root Cause Investigation: Post the occurrence of incident, SOC is responsible for investigating when, how and why an incident occurred. SOC analyzes all logs to identify the root cause of the incident and prevent its reoccurrence after incorporating learnings from the incident. While SOC serves twofold purpose, i.e., assessing and alerting security threats in real time thereby continuously improving organization’s security posture , however, setting-up own SOC may be onerous for the small REs. Therefore, to improve the cybersecurity posture of such REs, CSCRF provides setting different types of SOC. CSCRF has mandated SOC for all REs (except client - based stock brokers having less than 100 clients). However, CSCRF allows REs to choose any one of the below models to utilize SOC services: 1. RE’s own/ group SOC 2. Market SOC implemented mandatorily by NSE, BSE and optionally by NSDL and/ or CDSL 3. Any other third-party managed SOC Small-Size and Self-certification category REs are mandated to be on-boarded on above-mentioned Market SOC. SEBI’s expectations from Market SOC are as follows: 1. To provide cyber hygiene for Indian securities market ecosystem by providing cost-effective solutions. 2. For small -size and mid -size REs, Market SOC shall also provide services of VAPT and cyber audit at an affordable cost. Further, the above-mentioned VAPT and cyber audit should be conducted by a CERT-In empanelled IS Auditing Organization. The particulars of the Market SOC shall be as follows: 1. The Market SOC shall be setup: a. Mandatorily by NSE and BSE b. Optionally by NSDL and/ or CDSL 2. The Market SOC shall be set up in accordance with the CSCRF requirements and shall ensure that participating REs are in compliance with CSCRF as applicable to them. 3. The Market SOC shall bridge technological gap for small REs and provide them robust SOC services. However, the responsibility and accountability for compliance with CSCRF rests with the REs. 4. The Market SOC shall evolv e continuously in order to incorporate new security controls and guidelines that may be issued by SEBI from time to time. 5. The Market SOC provider shall ensure that the REs participating in their SOC adhere to the minimum IT guidelines and security protocols all the time. 6. NSE and BSE (NSDL and CDSL , if applicable) shall carry out audit of their Market SOC activity annually and submit the report to SEBI. Functional efficacy of market SOC shall be measure d in accordance with Annexure-N of CSCRF and shall be reported along with market SOC providers’ cyber audit report.
+
+Objective DE.DP.O Detection Process @p70
+Detection processes and procedures are maintained and tested to ensure awareness of anomalous events.
+
+Standard DE.DP.S1 Detection Process @p70
+Roles and responsibilities for detection are defined to ensure accountability.
+
+Standard DE.DP.S2 Detection Process @p70
+REs shall ensure that d etection processes are tested by developing playbooks and use-cases.
+
+Standard DE.DP.S3 Detection Process @p70
+Event detection information shall be communicated as per the regulatory requirements and organizational policies.
+
+Standard DE.DP.S4 Detection Process @p70
+MIIs and Qualified REs shall conduct goal-based adversarial simulation red teaming exercise on a periodic basis to identify potential weaknesses within the organization’s cyber defense.
+
+Standard DE.DP.S5 Detection Process @p70
+REs shall conduct t hreat hunting and compromise assessment on a regular basis.
+
+Objective RS.MA.O Incident Management @p71
+Incident response plans and procedures are executed and maintained in order to ensure response to detected/ known cybersecurity incidents.
+
+Standard RS.MA.S1 Incident Management @p71
+A comprehensive CCMP shall be documented with scenario -based SOP. Further, incident response management plan shall also be a part of CCMP. Additionally , response plan and execution of required SOP shall be triggered as soon as an incident occurs.
+
+Standard RS.MA.S2 Incident Management @p71
+REs shall optimize the ir ability to respond in a timely and appropriate manner to adverse conditions, stresses, attacks, or indicators of these. This will maximize the REs’ ability to maintain business operations, limit consequences, and avoid destabilization.
+
+Standard RS.MA.S3 Incident Management @p71
+REs shall prepare contingency plans, COOP, training, exercises, and incident response and recovery plans for their systems and infrastructure and get them approved from their respective Board/ Partners/ Proprietor.
+
+Standard RS.MA.S4 Incident Management @p72
+Cybersecurity incidents shall be contained and mitigated. Further, newly identified vulnerabilities shall be mitigated or documented as accepted risks.
+
+Standard RS.MA.S5 Incident Management @p72
+MIIs and Qualified REs shall get onboarded to CSK (Cyber Swachhta Kendra) and other CERT-In initiatives as notified from time to time.
+
+Box Item 12 Cybersecurity Incidents – Classification and Response @p72
+ CSCRF has classified cybersecurity incidents into four categories: 1. Low severity 2. Medium severity 3. High severity 4. Critical severity  Cybersecurity incident response process can be divided into several phases. Cyber incident response handling can be divided into four broad phases: 1. Preparation: This phase covers not only establishment of incident response capabilities to ensure RE’s readiness to respond to incidents but also prevention of incidents by having secure systems, networks, and applications. CSCRF has mandated REs to have an effective policy, response plan/strategy, communication, and documentation. 2. Detection and Analysis: Detection and analysis phase involves: i. Collection of data and logs ii. Identification of IOAs iii. Identifying a baseline for normal behavior, and iv. Correlating events to check deviation in behavior. 3. Containment, Eradication & Recovery: The objective of containment is to mitigate the incident before it overwhelms RE’s resources and causes more damage. In eradication and recovery phase, all affected systems shall be isolated from the RE’s network. Once the affected systems have been isolated, remediation steps should be taken to resume normal operations. 4. Post-incident activity: Lessons learned should be shared within the organization to improve the RE’s security measures and incident handling process.  CSCRF covers aforementioned incident handling process through various standards and guidelines , and ensures that REs become more cyber resilient and provide a better response to cybersecurity incidents. Further, timeline s for handling cyber incidents and report submission have also been provided in this framework.
+
+Objective RS.CO.O Incident Response Reporting and Communication @p72
+Response activities are coordinated with internal and external stakeholders (e.g. external support from CERT-In, law enforcement agencies , etc. ). Voluntary information sharing occurs with external stakeholders to achieve broader cybersecurity situational awareness.
+
+Standard RS.CO.S1 Incident Response Reporting and Communication @p72
+An SOP, documenting the roles and responsibilities of REs’ personnel (with respect to cybersecurity incident response), shall be prepared and implemented.
+
+Standard RS.CO.S2 Incident Response Reporting and Communication @p72
+Any cybersecurity incident falling under CERT -In Cybersecurity directions21 shall be notified to SEBI, CERT -In, and NCIIPC (as 21 Refer Q 30 in CERT-In Cybersecurity directions: https://www.cert- in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf applicable) within a stipulated time . Any/ all other cybersecurity incident(s) shall be reported to SEBI, CERT-In and NCIIPC (as applicable) as per guidelines.
+
+Standard RS.CO.S3 Incident Response Reporting and Communication @p73
+In the event of a cybersecurity incident, REs shall coordinate with stakeholders as per their CCMP.
+
+Objective RS.AN.O Incident Analysis @p73
+Incident a nalysis is conducted to ensure effective response and support recovery activities.
+
+Standard RS.AN.S1 Incident Analysis @p73
+Processes shall be established to receive, analyze and respond to vulnerabilities/ incidents disclosed to the RE from internal and external sources (e.g. internal testing, security bulletins, or security researchers).
+
+Standard RS.AN.S2 Incident Analysis @p73
+Cybersecurity incidents shall be categorized in-line with categorization given in RE’s CCMP.
+
+Standard RS.AN.S3 Incident Analysis @p73
+Detailed investigation of cybersecurity incidents, and alerts as well as a forensic analysis (as appropriate) shall be done to identify the root-cause of the incident, the modus operandi of the threat actor, lateral movement of the threat actor (if any), and to prevent the reoccurrence of similar incidents.
+
+Standard RS.AN.S4 Incident Analysis @p73
+RCA shall be done to: a. Determine the gaps in terms of people, process es, and technology that led to the incident, and b. Further enhance the RE’s security posture to prevent/ mitigate similar cybersecurity Incidents in the future.
+
+Standard RS.AN.S5 Incident Analysis @p73
+Impact analysis of the incident shall be mandatorily conducted by the REs. Further, RCA and forensics analysis ( as appropriate ) shall be performed as per ‘Classification and Handling of Cybersecurity Incidents’ SOP attached at Annexure-O.
+
+Objective RS.IM.O Improvements @p73
+RE’s response activities are improved by incorporating lessons learned from current and previous detection/ response activities.
+
+Standard RS.IM.S1 Improvements @p73
+Lessons learned from incident handling activities shall be incorporated into incident response plans, training, and testing, and resulting changes shall be implemented accordingly.
+
+Standard RS.IM.S2 Improvements @p73
+Changes to the response plan shall be communicated to RE’s designated key personnel.
+
+Objective RC.RP.O Incident Recovery Plan Execution @p74
+Recovery processes and procedures are executed and maintained to ensure timely restoration of systems or assets affected by cybersecurity incidents.
+
+Standard RC.RP.S1 Incident Recovery Plan Execution @p74
+Recovery plan of REs shall have different cyber-scenario based classifications.
+
+Standard RC.RP.S2 Incident Recovery Plan Execution @p74
+RTO and RPO, as specified by SEBI, shall be mandated while executing recovery plan for the restoration of systems after a cybersecurity incident.
+
+Standard RC.RP.S3 Incident Recovery Plan Execution @p74
+REs shall periodically conduct d rills for testing different recovery scenarios.
+
+Standard RC.RP.S4 Incident Recovery Plan Execution @p74
+Backup and recovery plan of data shall be documented to ensure that there is no data loss.
+
+Objective RC.CO.O Incident Recovery Communication @p74
+Restoration activities are coordinated with internal and external stakeholders.
+
+Standard RC.CO.S1 Incident Recovery Communication @p75
+Public relations management as defined in the recovery plan shall be undertaken in the event of a cybersecurity incident.
+
+Standard RC.CO.S2 Incident Recovery Communication @p75
+REs shall communicate recovery activitie s to internal and external stakeholders as well as executive and management teams.
+
+Standard RC.CO.S3 Incident Recovery Communication @p75
+REs shall inform a ctions taken during recovery process to all related stakeholders.
+
+Objective RC.IM.O Improvements @p75
+Recovery planning and processes are improved by incorporating lessons learned from execution of recovery plans and processes.
+
+Standard RC.IM.S1 Improvements @p75
+Recovery plans shall be updated and improved to incorporate lessons learned from cybersecurity incidents.
+
+Standard RC.IM.S2 Improvements @p75
+REs cyber resilience capabilities shall be upgraded through periodic drills to ensure safe and timely restoration of critical operations.
+
+Objective EV.ST.O Strategies @p76
+A major component of cyber resilience is the ability to adapt and improve the security posture to stay ahead of threats.
+
+Standard EV.ST.S1 Strategies @p76
+REs shall f ormulate strategies to anticipate new attack vectors by removing or applying new controls to compensate for identified vulnerabilities or weaknesses, reducing or manipulating attack surfaces, and proactively orienting controls, practices, and capabilities to prospective, emerging, or potential threats.
+
+Standard EV.ST.S2 Strategies @p76
+REs shall d emonstrate heterogeneity to mi nimize common mode failures, particularly threat events exploiting common vulnerabilities.
+
+Standard EV.ST.S3 Strategies @p76
+REs shall confirm post-incident modification of business functions and supporting processes to handle adversity and address environmental changes more effectively. In case of a cybersecurity incident, learning shall be incorporated to improve and evolve their cyber resilience posture.
+
+Standard EV.ST.S4 Strategies @p76
+MIIs and Qualified REs shall continuously adapt and evolve to counter new cybersecurity threats and challenges.
+
+Standard EV.ST.S5 Strategies @p76
+Mid-size and Small -size REs shall periodically evaluate their cyber resilience posture.
+

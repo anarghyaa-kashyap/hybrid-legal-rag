@@ -1,0 +1,245 @@
+[
+ {
+  "chunking": "fixed",
+  "embedder": "lsa-32",
+  "retriever": "dense",
+  "recall": 0.5850340136054422,
+  "ctx_precision": 0.5612244897959183,
+  "mrr": 0.5578231292517006,
+  "fact_coverage": 0.6700680272108844
+ },
+ {
+  "chunking": "fixed",
+  "embedder": "n/a",
+  "retriever": "BM25",
+  "recall": 0.6156462585034013,
+  "ctx_precision": 0.6095238095238096,
+  "mrr": 0.6061224489795918,
+  "fact_coverage": 0.6802721088435375
+ },
+ {
+  "chunking": "fixed",
+  "embedder": "lsa-32",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.6054421768707483,
+  "ctx_precision": 0.5952380952380952,
+  "mrr": 0.5935374149659863,
+  "fact_coverage": 0.6598639455782314
+ },
+ {
+  "chunking": "fixed",
+  "embedder": "lsa-64",
+  "retriever": "dense",
+  "recall": 0.608843537414966,
+  "ctx_precision": 0.6153061224489795,
+  "mrr": 0.6163265306122448,
+  "fact_coverage": 0.6598639455782314
+ },
+ {
+  "chunking": "fixed",
+  "embedder": "lsa-64",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.6156462585034013,
+  "ctx_precision": 0.6085034013605443,
+  "mrr": 0.6061224489795918,
+  "fact_coverage": 0.6598639455782314
+ },
+ {
+  "chunking": "fixed",
+  "embedder": "lsa-128",
+  "retriever": "dense",
+  "recall": 0.608843537414966,
+  "ctx_precision": 0.6153061224489795,
+  "mrr": 0.6163265306122448,
+  "fact_coverage": 0.6598639455782314
+ },
+ {
+  "chunking": "fixed",
+  "embedder": "lsa-128",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.6156462585034013,
+  "ctx_precision": 0.6085034013605443,
+  "mrr": 0.6061224489795918,
+  "fact_coverage": 0.6598639455782314
+ },
+ {
+  "chunking": "fixed",
+  "embedder": "lsa-256",
+  "retriever": "dense",
+  "recall": 0.608843537414966,
+  "ctx_precision": 0.6153061224489795,
+  "mrr": 0.6163265306122448,
+  "fact_coverage": 0.6598639455782314
+ },
+ {
+  "chunking": "fixed",
+  "embedder": "lsa-256",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.6156462585034013,
+  "ctx_precision": 0.6085034013605443,
+  "mrr": 0.6061224489795918,
+  "fact_coverage": 0.6598639455782314
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "lsa-32",
+  "retriever": "dense",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8180272108843536,
+  "mrr": 0.8248299319727891,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "n/a",
+  "retriever": "BM25",
+  "recall": 0.9319727891156464,
+  "ctx_precision": 0.8685374149659865,
+  "mrr": 0.8704081632653061,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "lsa-32",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.9421768707482994,
+  "ctx_precision": 0.8642857142857142,
+  "mrr": 0.864625850340136,
+  "fact_coverage": 0.7585034013605442
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "lsa-64",
+  "retriever": "dense",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8503401360544218,
+  "mrr": 0.8537414965986395,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "lsa-64",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8629251700680272,
+  "mrr": 0.8629251700680272,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "lsa-128",
+  "retriever": "dense",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8469387755102041,
+  "mrr": 0.8503401360544217,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "lsa-128",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8459183673469388,
+  "mrr": 0.8493197278911563,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "lsa-256",
+  "retriever": "dense",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8469387755102041,
+  "mrr": 0.8503401360544217,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "sentence",
+  "embedder": "lsa-256",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8459183673469388,
+  "mrr": 0.8493197278911563,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "parent",
+  "embedder": "lsa-32",
+  "retriever": "dense",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8180272108843536,
+  "mrr": 0.8248299319727891,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "parent",
+  "embedder": "n/a",
+  "retriever": "BM25",
+  "recall": 0.9319727891156464,
+  "ctx_precision": 0.8685374149659865,
+  "mrr": 0.8704081632653061,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "parent",
+  "embedder": "lsa-32",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.9421768707482994,
+  "ctx_precision": 0.8642857142857142,
+  "mrr": 0.864625850340136,
+  "fact_coverage": 0.7585034013605442
+ },
+ {
+  "chunking": "parent",
+  "embedder": "lsa-64",
+  "retriever": "dense",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8503401360544218,
+  "mrr": 0.8537414965986395,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "parent",
+  "embedder": "lsa-64",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8629251700680272,
+  "mrr": 0.8629251700680272,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "parent",
+  "embedder": "lsa-128",
+  "retriever": "dense",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8469387755102041,
+  "mrr": 0.8503401360544217,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "parent",
+  "embedder": "lsa-128",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8459183673469388,
+  "mrr": 0.8493197278911563,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "parent",
+  "embedder": "lsa-256",
+  "retriever": "dense",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8469387755102041,
+  "mrr": 0.8503401360544217,
+  "fact_coverage": 0.7482993197278911
+ },
+ {
+  "chunking": "parent",
+  "embedder": "lsa-256",
+  "retriever": "hybrid (RRF)",
+  "recall": 0.9217687074829933,
+  "ctx_precision": 0.8459183673469388,
+  "mrr": 0.8493197278911563,
+  "fact_coverage": 0.7482993197278911
+ }
+]

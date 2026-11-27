@@ -1,0 +1,56 @@
+@doc_id: ISP-2024
+@title: Acme Information Security Policy
+@type: corporate_policy
+@aliases: information security policy; infosec policy; security policy; acme information security policy
+@label: Section
+
+Section 1.1 Scope
+This Policy applies to all information systems, networks, applications and data owned or operated by the Company, and to all users including contractors.
+
+Section 2.1 Least Privilege
+Access to systems and data shall be granted on a need-to-know and least-privilege basis, and shall be approved by the data owner.
+
+Section 2.2 Access Reviews
+User access rights shall be reviewed every quarter by the data owner. Access of leavers shall be revoked within 24 hours of the last working day.
+
+Section 2.3 Privileged Access
+Privileged access and remote access shall require multi-factor authentication. Privileged sessions shall be recorded and the recordings retained for 12 months.
+
+Section 3.1 Password Standard
+Passwords shall have a minimum length of 14 characters and shall not repeat any of the last 12 passwords. Accounts shall lock after 5 failed attempts.
+
+Section 4.1 Encryption at Rest
+Confidential and personal data shall be encrypted at rest using AES-256 or stronger.
+
+Section 4.2 Encryption in Transit
+Data in transit over public networks shall be protected using TLS 1.2 or higher.
+
+Section 4.3 Key Management
+Encryption keys shall be stored in a hardware security module and rotated at least every 12 months. Keys shall be stored separately from the data they protect.
+
+Section 5.1 Logging
+Security-relevant events shall be logged and retained for 12 months. At least the latest 90 days of logs shall be immediately available for analysis.
+
+Section 5.2 Monitoring
+The Security Operations Centre shall monitor alerts around the clock. Critical alerts shall be triaged within 15 minutes.
+
+Section 6.1 Incident Classification
+Incidents are classified from S1 (critical) to S4 (low). An S1 incident is one involving confirmed compromise of personal data or loss of a critical system.
+
+Section 6.2 Incident Response Times
+An S1 incident shall be acknowledged within 30 minutes and an incident commander shall be appointed. An S2 incident shall be acknowledged within 2 hours.
+
+Section 6.3 Post-Incident Review
+A written post-incident review shall be completed within 10 working days of the closure of any S1 or S2 incident.
+
+Section 7.1 Vendor Access
+Vendors shall access Company systems only through the approved jump host using individual accounts. Shared accounts are prohibited. Vendor access shall expire after 90 days unless renewed.
+
+Section 8.1 Endpoint Security
+All laptops shall use full-disk encryption and endpoint detection software. A lost or stolen device shall be reported to the Service Desk within 4 hours.
+
+Section 9.1 Backups
+Critical systems shall have daily incremental and weekly full backups, stored in a separate location. Restoration shall be tested every quarter.
+
+Section 10.1 Recovery Objectives
+Critical systems shall have a recovery time objective of 4 hours and a recovery point objective of 1 hour. The business continuity plan shall be tested annually.

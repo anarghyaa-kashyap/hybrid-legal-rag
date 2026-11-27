@@ -1,0 +1,82 @@
+[
+ {
+  "id": "h01",
+  "cat": "paraphrase",
+  "q": "Can the government stop personal data being sent to certain foreign countries?",
+  "gold": [
+   "DPDP-2023 §16"
+  ],
+  "facts": [
+   "restrict the transfer"
+  ]
+ },
+ {
+  "id": "h02",
+  "cat": "paraphrase",
+  "q": "Do REs need to hold their own encryption keys when using cloud?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P6.27"
+  ],
+  "facts": [
+   "Bring Your Own Key"
+  ]
+ },
+ {
+  "id": "h03",
+  "cat": "paraphrase",
+  "q": "How long do REs already on cloud have to become compliant with the framework?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P9.16"
+  ],
+  "facts": [
+   "12 months"
+  ]
+ },
+ {
+  "id": "h04",
+  "cat": "paraphrase",
+  "q": "Can SEBI inspect the cloud provider's premises directly?",
+  "gold": [
+   "SEBI-CLOUD-2023 Item P7.5"
+  ],
+  "facts": [
+   "search and seizure"
+  ]
+ },
+ {
+  "id": "h05",
+  "cat": "paraphrase",
+  "q": "Must supplier contracts include cybersecurity measures?",
+  "gold": [
+   "SEBI-CSCRF-2024 Standard GV.SC.S3"
+  ],
+  "facts": [
+   "Contracts with suppliers"
+  ]
+ },
+ {
+  "id": "h06",
+  "cat": "paraphrase",
+  "q": "Where does the CSCRF say regulatory data must be kept?",
+  "gold": [
+   "SEBI-CSCRF-2024 Standard PR.DS.S2"
+  ],
+  "facts": [
+   "legal boundaries of India"
+  ]
+ },
+ {
+  "id": "h07",
+  "cat": "out_of_scope",
+  "q": "What is the GDPR fine for a data breach?",
+  "gold": [],
+  "facts": []
+ },
+ {
+  "id": "h08",
+  "cat": "out_of_scope",
+  "q": "How do I reset my trading account password?",
+  "gold": [],
+  "facts": []
+ }
+]
